@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "headline": "Staggered Cell Lantern",
+  "headlineEn": "Staggered Cell Lantern",
+  "summary": "三段にずらした多角形の窓が、上方へ広がる連続殻を貫く非具象照明習作。",
+  "summaryEn": "Staggered polygonal cells perforate a tapered continuous shell.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-11-29_staggered-cell-lantern.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/staggered-cell-lantern.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/staggered-cell-lantern.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/staggered-cell-lantern-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/staggered-cell-lantern.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_staggered_cell_lantern.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "r=62+17u+2.5cos(3θ+0.25u) mm、u=z/162。z=49/91/132 mmの三段に3/4/3個の多角形開口を位相をずらして配し、角幅0.42/0.34/0.43 rad、高さ半幅17/20/16 mm。名目肉厚4.0 mm。底からLEDを出し入れする設計想定で、上端も開放。実LEDの通路・受け・保持方式は未確定。 STL外形158.05×158.65×162.00 mm。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "11月26日のアーチ、27日の蛇行開口、28日の独立フィンと比べ、連続したテーパー殻、三段の多角形孔、交互の個数と位相、グラファイト材、上方からの斜め画角に変更。初回は暗く円筒的で開口縁が粗かったため、上方の張り出し、メッシュ密度、材質明度、露出と画角を修正して再レンダー。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "専用GLBビューアで床・壁へ理想点光源の影を投影し、光源高さ、相対光量、色、回転を操作できる。35 mmと95 mmの二条件を比較対象とする。仮想点光源と不透明GLBによる参考投影であり、Eteviaタッチライト／充電式E26の実測配光・照度・透過・温度を表さない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】連続した底縁は接地面を作り、開口間に構造ウェブを残す。ただし開口上面の積層品質とLED挿抜は未確定。【STL】外形158.05×158.65×162.00 mm、473,116三角形、全709,674辺の面接続数は2。連結成分と面方向は未検証。【未検証】スライサー、実物印刷、Etevia/E26の挿抜・操作・充電・保持・換気・発熱・実配光。固定方式と印刷候補は未決定。外部AIレビューは未実施。"
+    }
+  ]
+}
