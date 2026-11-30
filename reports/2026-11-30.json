@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "headline": "Helical Ribbon Cage",
+  "headlineEn": "Helical Ribbon Cage",
+  "summary": "四本の幅広い螺旋帯が、開いた底輪と冠をつなぐ非具象の照明習作。",
+  "summaryEn": "Four broad rising ribbons join an open foot and crown.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-11-30_helical-ribbon-cage.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/helical-ribbon-cage.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/helical-ribbon-cage.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/helical-ribbon-cage-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/helical-ribbon-cage.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_helical_ribbon_cage.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "半径r=67+13sin²(πu)+5u+2cos(2θ+0.5u) mm、u=z/170。四本の帯は断面を高さに応じて0.83u+0.11sin(πu) rad回転し、各帯角幅0.47 rad。上下の連続輪は22/19 mm高。名目肉厚4.4 mm。底面開放で着脱式光源を下から出し入れする想定。受け・固定方式は未決定。 STL外形161.50×155.70×170.00 mm。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "11月27日の蛇行切り欠き、28日の独立放射フィン、29日の多角形窓付き殻に対し、四本の連続した上昇帯、上下を結ぶ輪構造、胴が張るシルエット、砂色セラミック、横からの斜め画角へ変更。初回画像の縁が階段状だったため、帯境界を高さごとに離散判定する方式から、断面全体を連続回転させる規則へ修正して再レンダー。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "専用GLBビューアは作品のGLBと理想点光源を使い、床と壁の影を表示する。高さ35 mmと95 mmの二条件、相対光量、色、回転を操作可能。これは仮想の不透明形状による投影であり、Eteviaタッチライトや充電式E26電球の実測配光・照度・透過・温度とは別。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】連続した底輪は接地面、上輪は帯の接続になる。大きな開口は通気経路の候補だが熱安全は示さない。【STL】外形161.50×155.70×170.00 mm、238,336三角形、357,504辺は全て2面に接続。連結成分・面方向・積層時の帯の支持は未確認。【残る弱点】帯と輪の接合は滑らかだが、斜め帯の積層品質は不明。【未検証】実物LEDの寸法・操作・充電・保持、スライサー、印刷、発熱、実配光。Etevia掲載70×70×91 mmとE26の寸法未確認という制約が残る。印刷候補は未選定。外部AIレビュー未実施。"
+    }
+  ]
+}
