@@ -1,0 +1,14 @@
+[
+  {
+    "name": "inner_screen",
+    "vertices": 178286,
+    "faces": 178300,
+    "nonmanifold_edges": 0
+  },
+  {
+    "name": "outer_screen",
+    "vertices": 137130,
+    "faces": 137140,
+    "nonmanifold_edges": 0
+  }
+]

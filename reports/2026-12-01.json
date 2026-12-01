@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-01",
+  "headline": "Interference Drum",
+  "headlineEn": "Interference Drum",
+  "summary": "外側5開口と内側7スリットの二層をずらし、重なりと影の変化を調べる非具象の照明習作。",
+  "summaryEn": "Two offset screens make changing overlaps and shadows.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-01_interference-drum.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/interference-drum.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/interference-drum.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/interference-drum-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/interference-drum.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_interference_drum.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "外側と内側は独立した着脱可能な円筒スクリーン。高さ138 mm。外側半径r=74+7sin²(πu)+2cos(3θ+1.1u) mm、内側r=58+5sin²(πu)+cos(3θ+1.1u) mm（u=z/138）。外側5開口は断面を+0.20u rad、内側7スリットは-0.35u rad回して生成。名目肉厚は両層4.2 mm、上下連続帯は22/18 mm。両層は底面でそれぞれ接地し、接合・位置決めは未設計。中心の底面通路は設計値で最小約φ105.6 mmだが、LED適合の保証ではない。 STL外形161.95×161.27×138.00 mm。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "11月28日の独立した放射フィン、29日の単層多角窓殻、30日の四本の螺旋帯と比較。二つの独立スクリーンによる前後の重なり、低く幅広いドラム形、5対7の異周期開口、石灰色と温かい石色の二層、低めの斜め画角に変更。初回レンダーで開口縁の段差が目立ったため、断面全体を連続回転する規則に変更し、材質と画角を修正して再レンダーした。非点灯時は二層の奥行きと重なりが主題。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "専用GLBビューアは作品の二層GLB、仮想点光源、床と壁の影を表示する。光源高さ35/95 mmの二条件を比較し、相対光量、色、回転も操作可能。二層開口の重なりによる影の変化を検討する表示で、Eteviaタッチライトや充電式E26電球の実測配光・照度・透過・温度ではない。投影観察は公開後に記録する。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】二つの底輪は各自で接地し、底面から光源を出し入れする想定。二層の保持・同心位置決め・転倒防止は未設計で、現物の外形、操作、充電、保持、換気、発熱を確認するまで固定方式を決めない。【STL】両スクリーンを一つのSTLに収録。630,880三角形、外形161.95×161.27×138.00 mm。Blenderメッシュ検査で内外の各スクリーンは非マニホールド辺0。二部品の相互固定、面方向、実スライスは未確認。【残る弱点】二層が独立しており位置ずれし得る。開口端に微小なメッシュ段差が残る。【未検証】事務所の実機スライス、実印刷、LED現物適合・操作・充電・保持・換気・温度・実配光。Etevia掲載70×70×91 mm、E26外寸未確認。印刷候補は未選定。外部AIレビュー未実施。【GA4】本番page_view送信は公開後に検証する。"
+    }
+  ]
+}
