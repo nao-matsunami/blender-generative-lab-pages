@@ -1,0 +1,11 @@
+{
+  "vertices": 252976,
+  "faces": 252984,
+  "nonmanifold_edges": 0,
+  "components": null,
+  "bounds_mm": [
+    168.7644805908203,
+    168.7644805908203,
+    160.0
+  ]
+}
