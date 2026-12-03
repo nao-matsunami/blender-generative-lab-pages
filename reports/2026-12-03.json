@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "headline": "Folded Spire Shade",
+  "headlineEn": "Folded Spire Shade",
+  "summary": "六つのずらした菱形開口と、くびれから広がる六折りの輪郭を組み合わせた非具象照明習作。",
+  "summaryEn": "Six staggered kite apertures cut through a folded waist and flared crown.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-03_folded-spire-shade.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/folded-spire-shade.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/folded-spire-shade.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/folded-spire-shade-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/folded-spire-shade.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_folded_spire_shade.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ178 mm、名目肉厚4.5 mm。半径r=67−14sin(πu)+11u+7.5cos(6θ−0.52u) mm、u=z/178。六つの開口は閉じた菱形断面の半径方向カッターで精確にブーリアン差分。開口中心は交互に89/97 mm、半高49 mm、半幅30 mm。底と上は開放、底から仮の光源を出し入れする。受けや固定方式は未決定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "11月30日の螺旋帯、12月1日の二層ドラム、12月2日の門型殻と比較。くびれた六折りの外形、縦に伸びた菱形の貫通窓、起伏が斜めへずれる面のリズム、青灰色の鉱物調、斜め上からの画角を採用。初回レンダーでは開口が現れず面が暗かった。カッターの法線、窓寸法、露出とカメラを修正して再レンダー。非点灯時は稜線の傾きとくびれを主題にする。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "専用GLBビューアで作品のGLB、内部の仮想点光源、床と壁の影を表示する。光源高さ35/95 mm、相対光量、色、回転を操作できる。実LEDは未選定で、Etevia/E26の配光・照度・透過・温度の測定ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】底の連続した接地輪と開いた上端を持つ。最小開口際幅、菱形上端の積層橋渡し、サンワ200-DG018回転台上の安定は未検証。【STL】外形170.46×158.93×178.00 mm、頂点37,562、面36,429、非マニホールド辺0、単一連結、符号付き体積は正。スライサー未実施。【残る弱点】菱形開口の尖端は印刷で荒れやすい可能性。固定具は設計していない。【未検証】実印刷、現物LEDの寸法・スイッチ・充電・保持・換気・熱・照度。印刷候補は未選定。外部AIレビュー未実施。【GA4】G-GD2PHJX65Fを公開ページに1回設定。実送信と受信は公開後に確認する。"
+    }
+  ]
+}
