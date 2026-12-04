@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-04",
+  "headline": "Crescent Basin",
+  "headlineEn": "Crescent Basin",
+  "summary": "低い接地輪から広がる浅い鉢形の殻に、傾いた楕円開口を五つ切り込んだ非具象照明習作。",
+  "summaryEn": "Five inclined elliptical cuts cross a broad, shallow, flared shell.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-04_crescent-basin.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/crescent-basin.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/crescent-basin.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/crescent-basin-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/crescent-basin.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_crescent_basin.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ112 mm、名目肉厚4.2 mm。半径r=57+31u^1.35+5cos(3θ+0.65u)u^1.4+3cos(θ−0.7)u mm、u=z/112。5つの傾斜楕円を閉じた半径方向カッターで切り抜く。中心高さ60/68 mm、半幅25 mm、半高21 mm、傾き14 mm。底は連続した接地輪で、底から光源を入れる想定。上端も開放。保持方式は現物確認後に決める。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月1日の二層ドラム、2日の鞍型門、3日の六折り尖塔と比較。背の低い広がる鉢形の外形、斜め楕円の貫通開口、連続する単殻、淡い石灰色の材質、上から斜めに覗く構図に変えた。初回はカッターの法線が逆で窓が消え、殻も暗かった。法線、開口寸法、露出、画角を修正して再レンダー。非点灯時の主題は開いた器と5つの切り込み。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "作品固有のGLBを仮想点光源で照らす。床と壁に投影し、光源高さ35/85 mm、相対光量、色、回転を操作できる。これはEteviaタッチライトや充電式E26電球の実測配光・照度・透過・温度を示さない。物理LEDでの明るさと影は未検証。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】底の連続輪と開放上端で挿抜経路を残す。名目壁厚4.2 mm、開口間の最狭幅は未測定。【STL】外形176.71×177.13×112.00 mm、非マニホールド辺0、符号付き体積は正。単一連結（107,916三角形）。スライサー未実施。【残る弱点】上からの視点では手前の開口が見えにくく、外面が単調。傾斜楕円の上縁は積層時の支持を要する可能性。【未検証】実印刷、実LEDの寸法・操作・充電・保持・換気・発熱・照度。印刷候補は未選定。外部AIレビュー未実施。【GA4】公開ページにG-GD2PHJX65Fを一回設定。実際のpage_view送信とリアルタイム受信は公開後に確認する。"
+    }
+  ]
+}
