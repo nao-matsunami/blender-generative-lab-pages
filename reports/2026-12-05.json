@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "headline": "Trihedral Drift",
+  "headlineEn": "Trihedral Drift",
+  "summary": "三葉の輪郭が上へ細まる単殻に、位相をずらした斜行開口を三つ通した非具象照明習作。",
+  "summaryEn": "Three drifting diagonal apertures cut a tapering tri-lobed ceramic shell.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-05_trihedral-drift.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/trihedral-drift.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/trihedral-drift.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/trihedral-drift-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/trihedral-drift.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_trihedral_drift.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ148 mm、名目肉厚4.4 mm。半径 r=73−11u+8cos(3θ+0.55u)+2.5cos(θ+0.7)sin(πu) mm、u=z/148。三葉の閉じた殻に、中心高さ67/76/85 mm、半幅17 mm、半高42 mm、斜行17 mmの楕円状貫通カッターを120度間隔で適用。底面は連続接地輪で内部へ挿入でき、上端も開放。固定方法は実LEDの現物測定まで未定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月2日の門形、3日の折れた尖塔、4日の浅い鉢形と比較。上へ細まる三葉の外形、三つの細長い斜行開口、位相が高さで変わる輪郭、青灰色の陶器質と斜めの画角を採用。初回は開口が細く殻が暗かった。開口幅と斜行、色、露出、画角を修正して再レンダーした。非点灯時は上縁の三葉と開口の傾きが主題。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "作品固有のGLBに仮想点光源を置き、床と壁の投影を見る。光源高さ35/95 mm、相対光量、色、回転を操作可能。これはEteviaタッチライトや充電式E26電球の実測配光、照度、透過、温度ではない。実ブラウザでの2条件比較は公開後に追記する。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】底部接地輪と上端開口はあるが、LEDの寸法・操作・充電・保持・換気・発熱は未確認。開口間の最狭構造幅は未測定。【STL】外形146.07×152.06×148.00 mm、非マニホールド辺0、符号付き体積正。連結性、スライサー、実物印刷は未検証。斜行開口上縁の支持と底の滑り、回転台上の安定性に懸念。印刷候補は未選定。外部AIレビュー未実施。【GA4】公開ページはG-GD2PHJX65Fを一回設定。page_view送信と受信は公開後に確認する。"
+    }
+  ]
+}
