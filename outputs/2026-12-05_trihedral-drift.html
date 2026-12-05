@@ -80,8 +80,8 @@
     floor.receiveShadow=true;
     floor.visible=false;
     scene.add(floor);
-    const wall=new THREE.Mesh(new THREE.PlaneGeometry(1800,900),studyMaterial.clone());
-    wall.position.z=-230;
+    const wall=new THREE.Mesh(new THREE.PlaneGeometry(700,420),studyMaterial.clone());
+    wall.position.z=-150;
     wall.receiveShadow=true;
     wall.visible=false;
     scene.add(wall);
@@ -124,8 +124,8 @@
       root.traverse(object=>{if(object.isMesh){object.castShadow=true;object.receiveShadow=true}});
       scene.add(root);
       floor.position.y=-halfHeight-2;
-      wall.position.y=floor.position.y+450;
-      camera.position.set(span*1.55,span*.90,span*.87);
+      wall.position.y=floor.position.y+210;
+      camera.position.set(span*2.2,span*1.05,span*2.0);
       controls.target.set(0,0,0);
       controls.minDistance=span*.6;
       controls.maxDistance=span*5;
