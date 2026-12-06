@@ -25,7 +25,7 @@
     <label for="light-color">Light colour</label>
     <select id="light-color"><option value="2700">Warm white 2700 K</option><option value="4000">Neutral white 4000 K</option><option value="6000">Daylight 6000 K</option></select>
     <label for="turn"><span>Rotate object (~60 s/rev)</span><input id="turn" type="checkbox"></label>
-    <p class="note">Light and shadow use this artwork’s GLB and an idealized point source inside the shade. The actual LED remains unselected; Etevia and E26 are only prior dimensional references, not measured light profiles. Material transmission, scattering, real beam spread, illuminance, and temperature are not simulated.</p>
+    <p class="note">Floor light and shadow use this artwork’s GLB and an idealized point source inside the shade. The actual LED remains unselected; Etevia and E26 are only prior dimensional references, not measured light profiles. Material transmission, scattering, real beam spread, illuminance, and temperature are not simulated.</p>
   </section>
   <div class="label">Blender GLB / 2026.12.06</div><div class="motion">drag orbit / pinch zoom / two-finger pan</div><div class="loading" id="loading">Loading Blender asset</div>
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"}}</script>
@@ -104,7 +104,7 @@
       lamp.visible=lit;
       emitter.visible=lit;
       floor.visible=lit;
-      wall.visible=lit;
+      wall.visible=false;
       ambient.intensity=lit ? .55 : 1.25;
       key.intensity=lit ? .85 : 1.8;
       rim.intensity=lit ? .45 : 1.15;
