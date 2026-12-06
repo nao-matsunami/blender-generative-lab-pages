@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "headline": "Offset Prism",
+  "headlineEn": "Offset Prism",
+  "summary": "軸を斜めに移した七面体の殻に、高さを交互にずらした多角形開口を貫通させた照明習作。",
+  "summaryEn": "Seven offset polygonal windows cut a leaning faceted limestone shell.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-06_offset-prism.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/offset-prism.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/offset-prism.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/offset-prism-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/offset-prism.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_offset_prism.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ154 mm、名目肉厚4.2 mm。七角形断面の外半径は高さ比u=z/154に対して76−15u+4sin(πu) mm。中心軸を上端で(+18,−10) mm移し、七面の各面を幅54 mm・半高52 mmの六角形開口で切る。開口の中心高さは68/84 mmを交互に取る。底部は連続した接地輪で、底からLEDを挿入する構想。上端も開放。実LEDの保持方法は未決定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月3日の折面尖塔、4日の浅い楕円開口の鉢、5日の三葉斜行スロット殻と比較。今回は七面体の斜めの軸、面ごとに交互にずれる多角形窓、連続する下部接地輪、石灰色の材質と低めの斜め視点を採用。初回は暗い樽形で窓が小さかったため、上部の絞りと軸偏位、開口、露出、カメラを修正して再レンダーした。非点灯時も面の傾きと開口のずれが読める。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "作品固有のGLBの内部に仮想点光源を置き、床と壁への投影を観察できる。光源高さ35/95 mm、相対光量、色、回転を操作可能。これは理想点光源の視覚検討であり、Eteviaタッチライトや充電式E26電球の実測配光・照度・透過・温度ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】下部の連続輪と上部開口があるが、各窓の上辺の造形支持、窓間の最小構造幅、底の平面性と回転台上の安定性は未評価。【STL】外形は約150×150×154 mm、名目肉厚4.2 mm。非マニホールド辺0、符号付き体積正。スライサーと実物印刷は未検証。【実測】LEDの寸法、操作、充電、保持、換気、発熱、配光は未測定。固定方法と印刷候補は未選定。外部AIレビュー未実施。"
+    }
+  ]
+}
