@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "headline": "Canted Petal",
+  "headlineEn": "Canted Petal",
+  "summary": "四葉の半径場を高さ方向に回し、広がる上縁と傾斜した4開口を作った照明習作。",
+  "summaryEn": "A rotating four-petal radius field flares upward around four canted windows.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-08_canted-petal.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/canted-petal.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/canted-petal.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/canted-petal-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/canted-petal.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_canted_petal.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ146 mm、名目肉厚4.6 mm。外半径 r=61+17u+11|cos(2(θ−0.28u))|^1.5+4u sin(4(θ−0.28u)) mm、u=z/146。四葉状の断面が上に向かって回転しつつ広がり、斜めの4開口を通して投影する。STL外形171.61×171.61×146 mm。上下開放、連続する下縁を接地想定。底からLEDを出し入れするが、実機の受け・保持・充電口位置は未確定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月5日の三葉斜めスロット、6日の傾斜七面体、7日のくびれた五波殻と比較。今回は外へ広がる四葉のシルエット、回転する四葉断面、4つの傾斜開口、暖色のチョーク材と低めの斜め視点に変更。初回プレビューで暗部と小さい開口が弱かったため、開口を拡大し、材質・露出・画角を修正して再レンダーした。"
+    },
+    {
+      "title": "光と影の検討",
+      "body": "作品固有のGLBと理想点光源で床への光・影を表示。光源高さ35/95 mm、相対光量、色、回転を操作可能。点光源は仮想モデルであり、Eteviaタッチライトや充電式E26電球の実測配光・照度・透過・温度ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】肉厚4.6 mm、上下開放、連続下縁。最小構造幅、転倒安定、LEDの操作・充電・保持・換気・発熱は未評価。【STL】非マニホールド辺0、符号付き体積正。スライサー、実印刷、実測は未実施。外部AIレビュー未実施。固定方式と印刷候補は未選定。【弱点】開口の周囲に広い無地面が残り、非点灯時の表面リズムが弱い。"
+    }
+  ]
+}
