@@ -77,7 +77,7 @@ def make_object(face,edge):
         bpy.context.view_layer.objects.active=ob;bpy.ops.object.modifier_apply(modifier=mod.name)
         bpy.data.objects.remove(cut,do_unlink=True)
     bm=bmesh.new();bm.from_mesh(mesh)
-    bmesh.ops.remove_doubles(bm,verts=bm.verts,dist=.0001)
+    bmesh.ops.remove_doubles(bm,verts=bm.verts,dist=.01)
     bmesh.ops.recalc_face_normals(bm,faces=bm.faces)
     audit={'vertices':len(bm.verts),'faces':len(bm.faces),'nonmanifold_edges':sum(not e.is_manifold for e in bm.edges),'signed_volume_mm3':bm.calc_volume(signed=True),'bounds_mm':[round(max(v.co[i] for v in bm.verts)-min(v.co[i] for v in bm.verts),2) for i in range(3)]}
     out=ROOT/'designs/lanterns/2026-12-09';out.mkdir(parents=True,exist_ok=True)
