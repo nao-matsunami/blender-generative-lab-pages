@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "headline": "Twist Colonnade",
+  "headlineEn": "Twist Colonnade",
+  "summary": "5本の螺旋柱が連続する底輪と上輪をつなぐ、非具象の照明習作。",
+  "summaryEn": "Five helical columns join a continuous foot and crown.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-09_twist-colonnade.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/twist-colonnade.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/twist-colonnade.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/twist-colonnade-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/twist-colonnade.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_twist_colonnade.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ164 mm、外形152.75×155.20×164 mm、名目肉厚4.4 mm。外半径r=72−7u+7sin(πu)+4cos(5θ−0.5u)sin(πu) mm、u=z/164。5本の荷重を担う柱の位相を高さ方向へ0.52 radずらし、柱の半角幅は中央0.31 rad、端で0.51 radへ広げる。連続した23 mmの底輪と21 mmの上輪につながる。底面の設計上の中心開口は約φ135 mm。底から光源を出し入れする想定だが受け・固定方式は未決定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月6日の傾いた七面体と多角窓、7日のくびれたフルート殻とレンズ窓、8日の上へ開く四葉殻と傾斜窓を退け、今回は5本の螺旋状の柱が上下の連続輪を直接つなぐ骨組みを主規則にした。シルエット、開口トポロジー、構成法、表面リズム、青灰のセラミック材、斜め画角を変更。初回は格子マスクの階段状開口と重い柱が弱かったため、解析的な曲線境界を持つBoolean切削へ変更し、柱幅・位相・材質・画角を修正して再レンダーした。非点灯時にも5本の柱の捩れが読める。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "この作品固有のGLBを理想点光源の周囲に表示し、床の投影を光源高さ35/95 mm、相対光量、色、回転で比較できるようにした。5つの大きな開口が投影を作る設計だが、実LEDの配光や投影を実測したものではない。Eteviaタッチライトと充電式E26電球の照度、発光面、材料透過、温度は未確認。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】名目肉厚4.4 mm、最も細い柱の周方向幅は中央付近で約38 mm、連続底輪・上輪、上下開放。底面平面性、転倒、LEDの着脱・操作・充電・保持・換気・発熱は未評価。【STL】Blender内のメッシュ監査で非マニホールド辺0、符号付き体積正。スライサーと実印刷は未実施。【実測】実LEDの寸法・配光・照度・透過・温度は未測定。固定方式と印刷候補は未選定。外部AIレビュー未実施。【弱点】開口上端の張り出しと床への影の輪郭はスライサー・実LEDで未検証。GA4 G-GD2PHJX65Fのタグは1回設定し、送信・受信は公開後に要確認。"
+    }
+  ]
+}
