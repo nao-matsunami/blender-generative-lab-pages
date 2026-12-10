@@ -140,8 +140,39 @@ async function copyProject() {
 }
 
 async function main() {
-  await copyProject();
-  await run("git", ["add", "."], targetDir);
+  const targetDate = process.env.PUBLISH_ONLY_DATE;
+  const outputList = process.env.PUBLISH_ONLY_OUTPUTS;
+  if (targetDate && outputList) throw new Error("Choose one targeted publish mode");
+  if (outputList) {
+    const files = [...new Set(outputList.split(",").map((file) => file.trim()).filter(Boolean))];
+    if (!files.length || files.some((file) => !/^\d{4}-\d{2}-\d{2}_[a-z0-9-]+\.html$/.test(file))) {
+      throw new Error("Invalid PUBLISH_ONLY_OUTPUTS list");
+    }
+    await ensurePublishRepo();
+    const paths = files.map((file) => `outputs/${file}`);
+    for (const relative of paths) await copyRecursive(path.join(sourceDir, relative), path.join(targetDir, relative));
+    await run("git", ["add", "--", ...paths], targetDir);
+  } else if (targetDate) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(targetDate)) throw new Error("Invalid PUBLISH_ONLY_DATE");
+    await ensurePublishRepo();
+    const slugs = (await fs.readdir(path.join(sourceDir, "outputs")))
+      .filter((file) => file.startsWith(`${targetDate}_`) && file.endsWith(".html"))
+      .map((file) => file.slice(11, -5));
+    const paths = ["index.html", `days/${targetDate}.html`, `reports/${targetDate}.json`];
+    for (const slug of slugs) paths.push(
+      `outputs/${targetDate}_${slug}.html`,
+      `exports/glb/${slug}.glb`, `exports/stl/${slug}.stl`,
+      `renders/${slug}.png`, `renders/${slug}-preview.png`,
+      `offline/generate_${slug.replaceAll("-", "_")}.py`,
+      `designs/lanterns/${targetDate}/${slug}.blend`,
+      `designs/lanterns/${targetDate}/audit.json`,
+    );
+    for (const relative of paths) await copyRecursive(path.join(sourceDir, relative), path.join(targetDir, relative));
+    await run("git", ["add", "--", ...paths], targetDir);
+  } else {
+    await copyProject();
+    await run("git", ["add", "."], targetDir);
+  }
   let hasChanges = true;
   try {
     await run("git", ["diff", "--cached", "--quiet"], targetDir, "ignore");

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "headline": "Asymmetric Sluice",
+  "headlineEn": "Asymmetric Sluice",
+  "summary": "二つの不等幅の斜め開口を、偏心した肩を持つ殻に切り込んだ非具象の照明習作。",
+  "summaryEn": "Two unequal diagonal apertures cut an offset taper shell.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-10_asymmetric-sluice.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/asymmetric-sluice.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/asymmetric-sluice.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/asymmetric-sluice-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/asymmetric-sluice.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_asymmetric_sluice.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ132 mm、外形160×160×132 mm、名目肉厚4.8 mm。u=z/132として、外半径r=80−31u+13exp(−((u−0.67)/0.13)^2)+7cos(θ−0.4)u+3cos(3θ+0.6)sin(πu) mm。二つの不等幅の斜め開口をBooleanで切削。設計上の底の内径は約φ150 mmで、底から着脱する構想だが固定部は未設計。連続した底縁・上縁でつながる。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月7日のくびれたフルート殻、8日の四葉状の上広がり、9日の五本の螺旋柱を避け、今回は下広がりの偏心殻に二つだけの不等形開口を設けた。シルエット、開口数と配置、構成法、表面の肩のリズム、石灰白の材質、斜めの画角を変更。初回は開口が隠れ、暗い塊に見えたため、開口位置・大きさ、肩形状、露出と画角を修正し再レンダーした。非点灯時の二つの空白が主役。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有のGLB、床・背面、理想点光源による可変表示。高さ、相対光量、色、回転を操作可能。高さ35 mmと95 mmで投影を比較する設計。これは仮想点光源の形状検討であり、Eteviaタッチライト・充電式E26電球の実測配光、照度、透過、温度とは区別する。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】4.8 mm名目肉厚、連続底縁で静置を想定するが、側面開口の薄い端、底面接地、重心、LEDの挿抜・操作・充電・保持・換気・発熱は未評価。【STL】101356三角面、独立した辺照合で全辺に2面、Blender監査で非マニホールド辺0、正体積。スライサー未実施。【実測】LEDの外形・配光・照度・透過・温度、造形材と実物の安定性は未測定。印刷候補未選定。外部AIレビュー未実施。【弱点】開口上部のブリッジと薄い先端はFDM造形で要検証。GA4タグの本番送信・受信も公開後に確認。"
+    }
+  ]
+}
