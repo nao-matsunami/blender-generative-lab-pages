@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "headline": "Folded Saddle",
+  "headlineEn": "Folded Saddle",
+  "summary": "六面の折りがつくる鞍型のくびれに、ずらした四つの多角開口を設けた照明習作。",
+  "summaryEn": "Six folded planes and four offset polygonal windows make a saddle-waisted shell.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-11_folded-saddle.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/folded-saddle.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/folded-saddle.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/folded-saddle-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/folded-saddle.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_asymmetric_sluice.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ136 mm、外形157.69×151.69×136 mm、名目肉厚4.6 mm。六角断面の半径をr=(68+8cos(πu)+9sin²(πu))cos(π/6)/cos(local)+10cos(3θ)(1−0.55u)、u=z/136とし、軸を上端で(10,−5) mm偏心。四つの互い違いの四角形開口をBooleanで切削。底と上は開放し、連続リムを残す。底からのLED挿入を想定するが保持部は未設計。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月8日の四葉状の曲面殻、9日の五本の螺旋柱、10日の下広がりの二開口殻から、六面の折りと鞍型のくびれ、互い違いの四開口、灰白色、斜めのカメラへ変更。シルエット、トポロジー、表面リズム、材質、構図が異なる。初回は暗く開口が小さかったため開口を拡大し、材質・露出とカメラを修正して再レンダー。非点灯時にも折り面と空白を読ませる。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有のGLBと理想点光源による床面の光・影の検討。光源高さ、相対光量、色、回転を操作でき、35 mmと95 mmの条件を比較できる。実LEDの発光面、配光、照度、透過、温度の実測ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】名目肉厚4.6 mmと連続底縁。開口付近の最小構造幅、接地、重心、LEDの出し入れ・操作・充電・保持・換気・発熱は未評価。【STL】Blender監査で非マニホールド辺0、正体積。独立した連結・辺照合とスライサー未実施。【実測】材料、実LEDの配光・照度・透過・温度、安定性は未測定。印刷候補未選定。外部AIレビュー未実施。【弱点】側面の開口縁と上部の張り出しはFDMで要検証。"
+    }
+  ]
+}
