@@ -1,0 +1,4 @@
+# Blender project files are kept in the local production workspace.
+# GitHub Pages deploys only the web-ready assets and design audits.
+*.blend
+*.blend1

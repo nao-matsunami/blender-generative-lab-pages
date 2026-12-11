@@ -24,7 +24,7 @@ async function ensureDir(targetPath) {
 }
 
 async function copyRecursive(from, to) {
-  if (from.endsWith(".blend1")) return;
+  if (from.endsWith(".blend") || from.endsWith(".blend1")) return;
   if (path.dirname(from) === path.join(sourceDir, "outputs") && !from.endsWith(".html")) return;
   const stat = await fs.lstat(from);
   if (stat.isDirectory()) {
@@ -164,7 +164,6 @@ async function main() {
       `exports/glb/${slug}.glb`, `exports/stl/${slug}.stl`,
       `renders/${slug}.png`, `renders/${slug}-preview.png`,
       `offline/generate_${slug.replaceAll("-", "_")}.py`,
-      `designs/lanterns/${targetDate}/${slug}.blend`,
       `designs/lanterns/${targetDate}/audit.json`,
     );
     for (const relative of paths) await copyRecursive(path.join(sourceDir, relative), path.join(targetDir, relative));
