@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "headline": "Cellular Bell",
+  "headlineEn": "Cellular Bell",
+  "summary": "九面のベル状殻に、寸法と位相を変えた二段の六角開口を刻む非具象照明習作。",
+  "summaryEn": "A nine-sided bell with two graded, staggered rows of hexagonal openings.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-12_cellular-bell.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/cellular-bell.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/cellular-bell.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/cellular-bell-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/cellular-bell.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_cellular_bell.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ150 mm、外形155.18×157.57×150 mm、名目肉厚4.8 mm。九角断面の半径をr=(71+9(1−u)²−11u+3sin(2πu))cos(π/9)/cos(local)、u=z/150とし、上端の軸を(8,−4) mm偏心。下段は幅19 mm・高さ19 mm、上段は15 mm・17 mmの六角開口を各9個、半セクター位相をずらしてBooleanで切削。底・上端は開放、底縁は連続。LEDは底から出し入れする想定で、固定方式は未確定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月9日の螺旋柱、10日の二つの大開口を持つ傾斜殻、11日の折り面と四開口の鞍型殻から、九面のベル状シルエット、18個の二段セル開口、格子状の表面リズム、淡い鉱物色と高めの斜め視点へ変更。初回プレビューでは開口が小さく暗かったため、開口寸法、材質、露出とカメラを修正して再レンダー。非点灯時も二段の開口位相を読める。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "固有GLBと理想点光源による床面のインタラクティブな検討。光源高さ、相対光量、色、回転を操作できる。高さ35 mmと95 mmを比較対象とする。これはEteviaまたは充電式E26の配光・照度・透過・温度の実測ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】名目肉厚4.8 mm、底の連続リム。開口間の最小幅、接地・重心、LEDの挿抜・保持・操作・充電・換気・発熱は未評価。【STL】Blender監査で非マニホールド辺0、正体積。連結性とスライサー結果は未確認。【実測】実LED、材料、温度、透過、実印刷は未実施。【弱点】下段開口の上面ブリッジと上端の薄い縁、セルの反復感。印刷候補は未選定。外部AIレビュー未実施。"
+    }
+  ]
+}
