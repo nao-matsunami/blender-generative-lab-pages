@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-13",
+  "headline": "Rift Pylon",
+  "headlineEn": "Rift Pylon",
+  "summary": "五角形の傾斜した塔体に、位相と傾きを変えた3本の長い開口を刻む非具象照明習作。",
+  "summaryEn": "A tapered pentagonal pylon opened by three long, drifting portal cuts.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-13_rift-pylon.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/rift-pylon.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/rift-pylon.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/rift-pylon-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/rift-pylon.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_rift_pylon.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "外形146.39×152.17×158 mm、高さ158 mm、五角断面の半径を r=(80−23u+5sin(πu)+3cos(a−0.8)u)cos(π/5)/cos(local)、u=z/158 とし、上端の軸を(11,−6) mm偏心。3面に幅46 mm・高さ96 mmの斜め四辺形開口をBooleanで切削。名目肉厚5.2 mm。底と上端は開放し、連続した底縁を確保。LEDは底から着脱する構想で、現物寸法と操作・充電を確認するまで保持方式は未確定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月10日の片側水路、11日の折り面の鞍型、12日の二段セル鐘形から、細く上昇する五角塔のシルエット、3つの長い開口、大面積の無開口面と間欠的なリズム、砂色の鉱物材と低い斜め視点に変更。初回は正面の無開口面が大きく暗かったため、開口幅と高さ、カメラと補助光を変更して再レンダー。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有のGLBと理想点光源による床面の検討。高さ35 mmと95 mmで投影を確認し、相対光量、色、回転を操作できる。Eteviaタッチライトや充電式E26の実測配光・照度・透過・温度とは別の参考表示。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】肉厚5.2 mm、底に連続した接地縁。局所的な最小構造幅と重心・転倒は未計算。底からのLED挿抜・保持、操作・充電・換気・熱も実物未確認。【STL】Blender監査で非マニホールド辺0・正体積。独立STL監査で41,420三角形、全辺2面接続、単一連結。スライサー未実施。【実測】実LEDと材料、印刷・温度・光学試験は未実施。【弱点】大きな開口の上辺の造形品質、暗い無開口面、実光源での投影の弱さが不明。印刷候補は未選定。外部AIレビュー未実施。"
+    }
+  ]
+}
