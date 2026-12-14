@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "headline": "Crosscut Drum",
+  "headlineEn": "Crosscut Drum",
+  "summary": "低く張り出す鼓形のシェードを、交差する二つの斜め貫通スリットで切り開く非具象照明習作。",
+  "summaryEn": "A bulged drum is traversed by two angled light channels.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-14_crosscut-drum.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/crosscut-drum.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/crosscut-drum.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/crosscut-drum-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/crosscut-drum.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_crosscut_drum.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "外形193.70×181.57×138 mm。半径 r=76+16sin(πu)+5cos(6a+0.8u)sin(πu)、u=z/138。名目肉厚5 mm。角度0と0.95 radの方向に、中心高さ70/91 mm・傾斜0.20/−0.13の貫通スリットをBooleanで切削。底と上を開き、連続した接地縁を残す。底から着脱するLED受けは現物確認後に設計。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12月11日の鞍型折面、12日のセル状鐘、13日の縦開口五角塔から、低い膨張した鼓形シルエット、交差する斜めスリットの開口トポロジー、滑らかな六回起伏の面リズム、灰色の鉱物材と高めの斜め構図に変更。初回レンダーは開口が小さく暗かったため、二つのスリットを拡幅し材質・露出・カメラを変更して再レンダー。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有のGLBと理想点光源による床面の検討。光源高さ35 mmと95 mm、相対光量、色、回転を操作できる。これはEteviaタッチライトまたは充電式E26の配光・照度・透過・温度の実測ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】5 mm肉厚、底の連続縁。局所最小幅、接地安定性、LED挿抜・保持・充電・操作・換気・発熱は未検証。【メッシュ】Blender監査は非マニホールド辺0、正体積。独立STL監査結果は別途記録。【実測】スライサー・印刷・実LEDの光学/熱試験なし。【弱点】横長スリット上辺の支持と、切削が交わる箇所の印刷品質。印刷候補は未選定。外部AIレビューは未実施。"
+    }
+  ]
+}
