@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "headline": "Radial Fan Cage",
+  "headlineEn": "Radial Fan Cage",
+  "summary": "七つの掃引開口が、上下の連続リングの間に放射状の柱を残す非具象照明習作。",
+  "summaryEn": "Seven swept apertures leave a radial cage between continuous rims.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-15_radial-fan-cage.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/radial-fan-cage.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/radial-fan-cage.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/radial-fan-cage-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/radial-fan-cage.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_radial_fan_cage.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "外形173.08×174.28×154 mm。半径 r=72+11sin(πu)+6cos(7a+u)sin(πu)、u=z/154。名目肉厚5 mm。角度を7等分した位置で、幅40 mm、底から20–126 mm、上へ12 mm掃引する開口をBooleanで切削。上下の連続リングを残す。底・上の開口からLEDを出し入れする想定だが、受けと固定方法は現物確認後に設計。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "12日のセル状鐘、13日の縦開口五角塔、14日の横断スロット鼓から、樽状の胴と7本の扇状柱、等分放射開口、周方向7波の面リズム、淡い石色と斜め構図に変更。初回レンダーは暗く開口が細かったため、開口幅と掃引、材質、露出、カメラを修正して再レンダー。非点灯時は柱の扇状流れと連続縁を鑑賞する。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有のGLBと理想点光源による床面の検討。高さ35 mmと95 mm、相対光量、色、回転を操作できる。放射状の開口が床に作る明暗の変化を検討するもので、Eteviaタッチライトまたは充電式E26の配光・照度・透過・温度の実測ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】名目肉厚5 mm、上下の連続縁。柱の局所最小幅、接地安定性、LED挿抜・保持・充電・操作・換気・発熱は未検証。【メッシュ】Blender監査は非マニホールド辺0、正体積。独立STL監査は81,168三角形、全エッジ2面接続、単一連結。【実測】スライサー・印刷・実LEDの光学/熱試験なし。【弱点】開口上部の橋の支持、局所的に細い柱、床への投影の弱さ。印刷候補は未選定。外部AIレビューは未実施。"
+    }
+  ]
+}
