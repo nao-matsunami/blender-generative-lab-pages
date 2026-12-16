@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "headline": "Torque Fold Lantern",
+  "headlineEn": "Torque Fold Lantern",
+  "summary": "五つの回転する折り目と菱形開口でつくる非具象照明習作。",
+  "summaryEn": "Five diamonds interrupt a turning five-fold shell.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-16_torque-fold-lantern.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/torque-fold-lantern.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/torque-fold-lantern.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/torque-fold-lantern-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/torque-fold-lantern.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_torque_fold_lantern.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "外形171.07×170.15×162 mm。断面半径 r=67+16u+5.5cos[5(a−0.19u)] mm、u=z/162。五つの折り目が高さに沿って回転するシェルに、5個の菱形開口を切削。名目肉厚5.2 mm、底部に26 mm、上部に30 mmの連続帯を残す。底面は水平で、下部の中心開口は計算上およそφ112 mm以上。LED受けと固定方式は未決定。"
+    },
+    {
+      "title": "直近3作との差と修正",
+      "body": "13日の縦開口塔、14日の横断スロット鼓、15日の放射状ケージと比較。上へ広がる五波の非円形シルエット、単一段の五つの菱形という開口トポロジー、回転する折り目の面リズム、石灰色、低い斜めカメラへ変更。非点灯時は縁の五波と菱形の交互リズムを見る。初回は暗く開口が小さかったため開口幅、材質、露出、画角を修正し再レンダー。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有GLBと仮想点光源の床面投影を操作できる。光源高さ、相対光量、色と回転に対応。高さ35 mmと95 mmの比較は公開ページで確認する。これはEteviaタッチライトまたは充電式E26電球の実測配光・照度・透過・温度ではない。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】名目肉厚5.2 mmと上下の連続帯。菱形先端の局所幅、支持と反り、LEDの挿抜・保持・充電・操作・換気・発熱は未検証。【メッシュ】Blender監査は非マニホールド辺0、正体積。独立STL監査は74,570三角形、全エッジ2面接続。連結性、スライサー、印刷、実LEDの光学/熱試験は未実施。【弱点】上部の大きな無開口帯、菱形先端の薄さ、床投影の可読性。印刷候補は未選定。外部AIレビューは未実施。GA4タグはG-GD2PHJX65Fを使用。page_view送信とRealtime受信は公開後に確認する。"
+    }
+  ]
+}
