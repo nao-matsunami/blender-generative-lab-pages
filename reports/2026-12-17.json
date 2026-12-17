@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "headline": "Faceted Constellation Lantern",
+  "headlineEn": "Faceted Constellation Lantern",
+  "summary": "六角錐台の面に非対称の多角形窓を散らした、非具象照明オブジェクトの習作。",
+  "summaryEn": "Staggered polygonal windows puncture a widening six-plane shade.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-17_faceted-constellation-lantern.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/faceted-constellation-lantern.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/faceted-constellation-lantern.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/faceted-constellation-lantern-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/faceted-constellation-lantern.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_faceted_constellation_lantern.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ158 mm、六角面の内接半径は底65 mmから上77 mmへ線形に広がる。八つの八角形窓を六面のうち五面に非対称に配置し、残る一面は連続面とした。外形154.0×177.82×158.0 mm、名目肉厚5.5 mm。窓の下端は設計上約26 mm以上、上端は約27 mm以上を残す。底面は連続した水平リングで、中心通路は設計値で約φ119 mm。LEDの固定方法は未決定。"
+    },
+    {
+      "title": "直近3作との差と初回修正",
+      "body": "14日の横断スリット鼓、15日の放射状スリットケージ、16日の回転五波シェルと比較。シルエットを直線面の六角錐台、トポロジーを面単位の散在する八角窓、構成方法を平面殻のBoolean開口、表面リズムを非対称な大小の窓、材質を淡いグラファイトへ変更。非点灯時は大きな面と小窓の密度差を検討する。初回は無開口面が正面を占め暗かったため、開口幅、材質、露出、カメラ位置を修正して再レンダーした。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有GLBを使う公開ビューアに、内部の仮想点光源と床の投影を設けた。光源高さ35 mmと95 mm、相対光量、色、回転を比較できる。点光源の床影はEteviaタッチライトや充電式E26電球の実測配光・照度・透過・温度を表さない。実際の二条件の観察は公開後に追記する。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】名目肉厚5.5 mm、水平な底リング、上下開口。局所的な窓間幅、開口上部の支持、安定性はスライサーと印刷で未検証。【メッシュ】Blender監査で非マニホールド辺0、正体積。独立STL監査で32,456三角形、全辺が2面接続、単一連結。【実物未検証】LEDの寸法、挿抜、保持、操作、充電、換気、発熱、実配光。印刷候補は未選定。外部AIレビューは未実施。【弱点】無開口面の単調さと仮想点光源影の実機との差。GA4 G-GD2PHJX65Fを計測タグに設定。"
+    }
+  ]
+}
