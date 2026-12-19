@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-19",
+  "headline": "Five Portal Crest",
+  "headlineEn": "Five Portal Crest",
+  "summary": "連続した足と開いた頂部を5本の位相移動する柱で結ぶ、非具象照明オブジェクトの習作。",
+  "summaryEn": "Five bowed portals connect a stable foot to an open crest; their midsections shift in phase.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-19_five-portal-crest.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/five-portal-crest.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/five-portal-crest.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/five-portal-crest-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/five-portal-crest.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_five_portal_crest.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "生成規則と寸法",
+      "body": "高さ164 mm。高さ18 mmの連続底リングと高さ15 mmの開放頂部リングを5本の湾曲した柱で接続。柱の中心は中腹で0.25 radずれ、頂部で元の位相に戻る。半径は高さの線形減少と正弦波の膨らみで決まる。主要パラメータは柱数5、柱角幅30°、位相変位0.25 rad、名目肉厚5.5 mm。外形152.13×152.85×164 mm。設計上の底面中心通路は約φ133 mm、頂部は約φ93 mm。保持具は未設計。"
+    },
+    {
+      "title": "直近3作との差と初回修正",
+      "body": "16日の回転折り面、17日の多面体の窓、18日の自由端を持つ旋回羽根と比較。閉じた頂部リングを持つ5つの大開口、柱の位相が往復する構成、下広がりの輪郭、明るい鉱物色、低めの斜め画角に変更。初回PNGは暗く左右対称に近かったため、柱を細くし位相移動を加え、材質・露出・カメラを変更して再レンダーした。非点灯時は柱と開口の重なりが主題。"
+    },
+    {
+      "title": "仮想光と影",
+      "body": "作品固有GLBの内部仮想点光源を用い、床と背面壁に現れる光と影を操作できる。高さ35 mmと95 mmを比較する。相対光量、色、回転を操作可能。これはEteviaタッチライトまたは充電式E26電球の実測配光、照度、材料透過、温度ではない。実機の光と影は未検証。"
+    },
+    {
+      "title": "懸念と証拠",
+      "body": "【設計推定】名目肉厚5.5 mm、柱の最小予定外周幅は頂部で約27 mm。底からの出し入れ、上下開口による通気を想定するが保持・操作・充電方式は未決定。【メッシュ】Blender監査で非マニホールド辺0、正体積。独立STL監査で127,440三角形、全辺が2面接続、単一連結。【未検証】スライサー、造形、底面の安定性、実LEDの寸法・操作・充電・保持・配光・温度。柱の中腹の張り出しと頂部接合が弱点。印刷候補は未選定。外部AIレビューは未実施。GA4 G-GD2PHJX65Fを設定。page_viewの送信とRealtime受信は未確認。"
+    }
+  ]
+}
