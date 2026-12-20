@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-20",
+  "headline": "Eclipse Basin",
+  "headlineEn": "Eclipse Basin",
+  "summary": "A low nonfigurative light vessel with three staggered kite apertures.",
+  "summaryEn": "Three staggered kite apertures cut across a low, three-wave vessel.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-20_eclipse-basin.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/eclipse-basin.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/eclipse-basin.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/eclipse-basin-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/eclipse-basin.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_eclipse_basin.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Rule and dimensions",
+      "body": "A 126 mm high shell with radius taper of 11 mm, a sine bulge and three shallow radial waves. Three asymmetric kite apertures are separated by 120 degrees. Main parameters: three waves, aperture half width 44 mm, aperture height 19 to 103 mm, nominal wall 5.5 mm. Outer bounds 175.93 x 177.75 x 126 mm. Continuous bottom and top edges; estimated bottom passage approximately 150 mm. No LED mount is fixed."
+    },
+    {
+      "title": "Changes and revision",
+      "body": "Compared with the polygonal windows of December 17, free vanes of December 18, and five portal supports of December 19: a low broad silhouette, a continuous shell cut by three unequal apertures, shallow triple surface wave, pale celadon, and higher oblique camera. Initial Blender render was too dark; widened apertures, brightened material and exposure, changed camera, and rendered again."
+    },
+    {
+      "title": "Virtual light and shadow",
+      "body": "The artwork GLB drives an interactive ideal point light floor study. Compare source heights 35 and 95 mm; relative output, colour and rotation are adjustable. The result is not a measured Etevia touch light or rechargeable E26 bulb beam, illuminance, transmission or temperature. Physical light and shadow remain untested."
+    },
+    {
+      "title": "Evidence and open concerns",
+      "body": "Design estimate: nominal wall 5.5 mm, bottom and top continuous; local webs and layer strength untested. Bottom insertion and open top may support access and ventilation, but fit, control, charging and retention require real devices. Blender mesh audit reports zero nonmanifold edges and positive volume. Independent binary STL audit found 75786 triangles and 0 edges without two faces. Slicer, print, stability, thermal and real photometry tests remain undone. Sharp aperture tips and wall transitions need review. No print candidate selected; no external AI review sent. GA4 G-GD2PHJX65F installed; page_view transport and Realtime receipt unconfirmed."
+    }
+  ]
+}
