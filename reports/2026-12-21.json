@@ -41,11 +41,11 @@
     },
     {
       "title": "Virtual light and shadow",
-      "body": "The interactive viewer loads this artwork’s GLB and places an ideal point source inside it. Height, relative brightness, colour and rotation can be changed. Floor and wall shadows show overlap of the two aperture layers; compare 35 and 95 mm source heights. The real Etevia or rechargeable E26 beam, illuminance, transmission and temperature have not been measured."
+      "body": "The interactive viewer loads this artwork’s GLB and places an ideal point source inside it. Height, relative brightness, colour and rotation can be changed. Live review at 35 mm showed a muted floor close to the foot; at 95 mm broad patches and overlapping shadows spread farther. Wall projection is weak from the default camera. The real Etevia or rechargeable E26 beam, illuminance, transmission and temperature have not been measured."
     },
     {
       "title": "Evidence and open concerns",
-      "body": "Blender mesh audit and independent STL audit are recorded alongside the generator. Slicer, printed junction strength, stability, light quality and thermal tests are pending. Etevia and E26 fit, control access, charging and retention require actual units; no mount is fixed. The nested sleeves may complicate support removal and cleaning. No print candidate selected. No independent AI review sent. GA4 G-GD2PHJX65F is present; actual page_view receipt remains to verify."
+      "body": "Blender mesh audit and independent STL audit are recorded alongside the generator. Slicer, printed junction strength, stability, light quality and thermal tests are pending. Etevia and E26 fit, control access, charging and retention require actual units; no mount is fixed. The plain upper rim and broad outer panels still weaken the unlit silhouette; nested sleeves may complicate support removal and cleaning. No print candidate selected. No independent AI review sent. GA4 G-GD2PHJX65F is present; actual page_view receipt remains to verify."
     }
   ]
 }
