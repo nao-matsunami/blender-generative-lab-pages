@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-21",
+  "headline": "Parallax Screen",
+  "headlineEn": "Parallax Screen",
+  "summary": "二重スクリーンの開口のずれで光と影を変える照明造形習作。",
+  "summaryEn": "Nested offset aperture screens create a changing overlap of light and shadow.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-21_parallax-screen.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/parallax-screen.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/parallax-screen.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/parallax-screen-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/parallax-screen.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_parallax_screen.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Rule and dimensions",
+      "body": "Two concentric open sleeves rise from one continuous foot. Five 45 mm slanted openings in the outer sleeve overlap seven 25 mm openings in the inner sleeve at different phases. The outer sleeve tapers 10 mm, inner 4 mm; a three-wave radial offset reaches 4.2 mm. Height 155 mm, bounds 168 x 168 mm, nominal walls 5 mm, 18 mm foot and approximately 100 mm bottom passage. The top is open. The LED cradle is intentionally undecided pending real device measurement."
+    },
+    {
+      "title": "Changes and revision",
+      "body": "Compared with December 18 free vanes, December 19 five portals, and December 20 low shell: nested screen topology, tapered upright silhouette, two-frequency aperture rhythm, chalk aluminium finish and lower oblique camera. The initial render was dark and hid the overlap. Openings were widened, material and exposure brightened, camera lowered, and Boolean defects corrected before final export."
+    },
+    {
+      "title": "Virtual light and shadow",
+      "body": "The interactive viewer loads this artwork’s GLB and places an ideal point source inside it. Height, relative brightness, colour and rotation can be changed. Floor and wall shadows show overlap of the two aperture layers; compare 35 and 95 mm source heights. The real Etevia or rechargeable E26 beam, illuminance, transmission and temperature have not been measured."
+    },
+    {
+      "title": "Evidence and open concerns",
+      "body": "Blender mesh audit and independent STL audit are recorded alongside the generator. Slicer, printed junction strength, stability, light quality and thermal tests are pending. Etevia and E26 fit, control access, charging and retention require actual units; no mount is fixed. The nested sleeves may complicate support removal and cleaning. No print candidate selected. No independent AI review sent. GA4 G-GD2PHJX65F is present; actual page_view receipt remains to verify."
+    }
+  ]
+}
