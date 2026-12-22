@@ -41,11 +41,11 @@
     },
     {
       "title": "Virtual light and shadow",
-      "body": "The interactive view uses this artwork’s GLB with an ideal point source and floor/wall receivers. Source height, relative brightness, colour and rotation are adjustable. At low and high source settings, compare the dense near-foot pattern with wider separated cell shadows; live browser observation is still needed. These are virtual projections, not Etevia or rechargeable E26 beam, illuminance, transmission or temperature measurements."
+      "body": "The interactive view loads this artwork’s GLB with an ideal point source and floor/wall receivers. Source height, relative brightness, colour and rotation are adjustable. Live browser review at 35 mm found almost no separated floor patches; at 95 mm a wider ring of cell-shaped light and shadow appeared. Wall effect remained weak. These are virtual projections, not Etevia or rechargeable E26 beam, illuminance, transmission or temperature measurements."
     },
     {
       "title": "Evidence and open concerns",
-      "body": "Blender mesh audit reports zero nonmanifold edges and positive signed volume. STL independent audit, slicer, print and physical LED checks remain pending. Cell ceilings and short frame junctions may need support or revision; top and underside access, stability, retention, operation, charging, ventilation and thermal behavior require real testing. No print candidate selected and no independent AI review sent."
+      "body": "Blender mesh audit reports zero nonmanifold edges and positive signed volume. Independent binary STL audit found 1,672 triangles with every edge incident to two faces. Slicer, print and physical LED checks remain pending. Cell ceilings and short frame junctions may need support or revision; stability, retention, operation, charging, ventilation and thermal behavior require real testing. No print candidate selected and no independent AI review sent. GA4 G-GD2PHJX65F tag and config appear once on the live page; page_view transport or Realtime receipt is unconfirmed."
     }
   ]
 }
