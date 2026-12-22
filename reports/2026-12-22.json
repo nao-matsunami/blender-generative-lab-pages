@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "headline": "Graded Cell Lantern",
+  "headlineEn": "Graded Cell Lantern",
+  "summary": "連続した外皮に段階的な多角形セルを開け、光と影の密度を探る造形習作。",
+  "summaryEn": "Graded polygonal apertures form one continuous tapered shade.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-22_graded-cell-lantern.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/graded-cell-lantern.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/graded-cell-lantern.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/graded-cell-lantern-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/graded-cell-lantern.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_graded_cell_lantern.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Rule and dimensions",
+      "body": "An eleven-column, six-row polygonal cell field is cut directly into one tapered shell. Cell inset varies as 0.19 + 0.055 sin(0.8 row + 1.3 column); a three-wave radius offset reaches 3 mm and the angular phase shifts 0.12 rad through height. Bounds 158.99 x 158.37 x 150 mm, nominal radial wall 5 mm, continuous 18 mm lower band. The underside and top remain open; the bottom passage is approximately 150 mm across. Narrowest projected cell frame is approximately 7 mm, to be confirmed in slicer. LED mount awaits actual unit measurements."
+    },
+    {
+      "title": "Changes and revision",
+      "body": "Compared with December 19 portals, December 20 low shell, and December 21 nested screens: continuous cellular topology, faceted tapered silhouette, graded polygonal surface rhythm, warm mineral material and higher oblique composition. Initial preview hid the cell interiors. Apertures were widened, material and exposure brightened, camera lowered and rerendered. Both PNGs were visually inspected."
+    },
+    {
+      "title": "Virtual light and shadow",
+      "body": "The interactive view uses this artwork’s GLB with an ideal point source and floor/wall receivers. Source height, relative brightness, colour and rotation are adjustable. At low and high source settings, compare the dense near-foot pattern with wider separated cell shadows; live browser observation is still needed. These are virtual projections, not Etevia or rechargeable E26 beam, illuminance, transmission or temperature measurements."
+    },
+    {
+      "title": "Evidence and open concerns",
+      "body": "Blender mesh audit reports zero nonmanifold edges and positive signed volume. STL independent audit, slicer, print and physical LED checks remain pending. Cell ceilings and short frame junctions may need support or revision; top and underside access, stability, retention, operation, charging, ventilation and thermal behavior require real testing. No print candidate selected and no independent AI review sent."
+    }
+  ]
+}

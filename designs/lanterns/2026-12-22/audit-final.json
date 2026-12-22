@@ -1,0 +1,11 @@
+{
+  "vertices": 704,
+  "faces": 836,
+  "nonmanifold_edges": 0,
+  "signed_volume_mm3": 225226.0044259171,
+  "bounds_mm": [
+    158.99,
+    158.37,
+    150.0
+  ]
+}
