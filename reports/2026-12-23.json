@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "headline": "Arc Projection Shade",
+  "headlineEn": "Arc Projection Shade",
+  "summary": "七つの折面に三本の弧の開口を統合し、壁へ意図した光の像を投影する習作。",
+  "summaryEn": "Three curved apertures in a folded shade compose a deliberate wall projection.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-23_arc-projection-shade.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/arc-projection-shade.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/arc-projection-shade.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/arc-projection-shade-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/arc-projection-shade.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_arc_projection_shade.py"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Rule and dimensions",
+      "body": "Seven unequal folded planes form one open-bottom and open-top shade. Three analytic parabolic ribbon apertures are cut through its front plane. Their center heights are 49, 91 and 132 mm, half widths 55, 49 and 42 mm, and slot width 10 mm. The arcs carry unequal curvature and tilt so the unlit face is composed rather than mechanically repeated. Bounds 165 x 143 x 170 mm; nominal wall 5–6 mm. The narrowest calculated front bridge between arcs is about 13.3 mm; the bottom is a continuous seven-sided contact rim. Bottom access and top opening are proposed for a removable cordless LED and ventilation, but no retainer is fixed before measuring the actual unit."
+    },
+    {
+      "title": "Changes and revision",
+      "body": "Compared with December 20 low three-window shell, December 21 nested screens and December 22 graded cellular skin: the upright seven-plane silhouette, single projection panel topology, analytic arc construction, sparse surface rhythm and oblique front composition all change. The first preview had no visible openings and the mesh had nonmanifold edges because the cutting prisms had incorrect end caps. Their topology was repaired; arcs were widened, material and camera changed, and the second Blender preview was visually reviewed."
+    },
+    {
+      "title": "Virtual projection setup",
+      "body": "At the specified front-facing angle, the ideal point source is approximately 100 mm behind the aperture panel and the wall starts 300 mm beyond it, giving about fourfold geometric magnification. The viewer combines the artwork's GLB and a separate ideal-ray wall diagram calculated from the generator's arc curves; the GLB also casts a virtual floor shadow. Source height, relative power, colour, wall distance and optional rotation are adjustable. Local browser review at 70 mm / 300 mm showed three distinct arcs. At 95 mm / 450 mm, the arcs shifted and enlarged; the lower arc approached the diagram edge. Rotation breaks alignment and the diagram depicts the 0-degree configuration only. These are ideal-source geometry checks, not Etevia/E26 beam, illuminance, transmission, thermal or physical projection measurements."
+    },
+    {
+      "title": "Evidence and open concerns",
+      "body": "Blender mesh audit reports zero nonmanifold edges, one positive signed volume and 165 x 143 x 170 mm bounds. Independent binary STL audit found 1,252 triangles, all 1,878 edges incident to two faces and one connected component. No slicer or physical print test was performed. Actual Etevia/E26 dimensions, insertion orientation, operation, charging, retention, ventilation, heat and optical blur remain unverified. Front bridge, aperture roof and bottom stability need slicer and physical review. No print candidate selected and no independent external AI review sent. Local desktop and 390 px phone-width viewer states were checked, including collapsed and open controls. The mobile framing was revised to keep the whole GLB visible. The actual LED's finite emitting area could blur or wash out the composed arcs; a cardboard aperture test with the real LED is needed."
+    }
+  ]
+}

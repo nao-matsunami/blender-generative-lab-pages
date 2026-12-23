@@ -2,6 +2,10 @@
 
 The user wants an ongoing family of nonfigurative, algorithmically generated forms that can become 3D-printed lanterns or light objects. **Phase Diagrid** is the accepted visual direction: the construction rule is visible in the finished silhouette. It is a reference point, not a template to repeat.
 
+## 2026-12-22 user direction — intentional projected images
+
+The user liked Graded Cell Lantern and wants the next phase to make deliberate images from apertures: text or a motif. Begin with a broad, legible motif and explore short text with a related exchangeable opening; design source, mask, baffles and target wall together. Use [projection-aperture-study.md](projection-aperture-study.md) as the current concept brief. A virtual point source is a composition test. The finite emitting area and beam of a real cordless rechargeable LED may blur or wash out the image, so do not promise readable letters before a physical test. Continue one actual-date work per scheduled daily run; do not add a second entry to make up numbers.
+
 ## Design boundary
 
 ### Direction confirmed 2026-11-11
