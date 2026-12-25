@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-25",
+  "headline": "Floor Five Monolith",
+  "headlineEn": "Floor Five Monolith",
+  "summary": "床から読める数字「5」を目標に、一筆の開口を逆投影して閉じた屋根の角柱シェードへ切り込む習作。",
+  "summaryEn": "A continuous inverse-projected aperture aims a bright numeral 5 at the floor.",
+  "links": [
+    {"label":"Interactive Blender GLB","url":"../outputs/2026-12-25_floor-five-monolith.html"},
+    {"label":"GLB","url":"../exports/glb/floor-five-monolith.glb"},
+    {"label":"STL","url":"../exports/stl/floor-five-monolith.stl"},
+    {"label":"Preview PNG","url":"../renders/floor-five-monolith-preview.png"},
+    {"label":"Transparent PNG","url":"../renders/floor-five-monolith.png"},
+    {"label":"Generator","url":"../offline/generate_floor_five_monolith.py"}
+  ],
+  "sections": [
+    {"title":"Rule and dimensions","body":"The designed floor 5 is a single 17 mm wide open stroke in a target region around x=-40..40 mm, y=-100..-190 mm, read from the near side. Rays from an ideal source at (0,+30,125) mm map it backwards to an intentionally distorted aperture in the front y=-75 mm plane. An asymmetric seven-sided shade tapers to a sealed 8 mm crown; the underside remains open. Bounds 179 × 154 × 152 mm, nominal minimum front wall 6 mm, at least 21.25 mm between the aperture and bottom edge, and a continuous ground rim. The mask spans x=-34.25..28.22 mm and z=21.25..66.28 mm. No specific holder has been set before measuring the commercial light."},
+    {"title":"Differences and revision","body":"Compared with December 21 nested screens, December 22 graded cellular openings and December 23 three wall arcs, this study changes the closed monocoque silhouette, one-piece inverse-projected opening topology, sealed-roof construction, sparse surface rhythm, ceramic graphite treatment and higher oblique composition. The initial Blender render was dark and top-heavy, and its roof mesh had 14 nonmanifold edges. The revision fixed the redundant faces, shortened the height, widened the stroke, lightened the material, changed the camera and was rerendered. Both PNGs were visually reviewed."},
+    {"title":"Virtual floor projection","body":"The public viewer renders the artwork's own GLB casting light and shadow onto the floor from a virtual point source, without drawing a separate numeral. In the local browser at source height 125 mm and 0° rotation, a continuous 5 was readable from the specified near side. At 95 mm, it widened and shifted; the lower arc ran beyond the viewport and readability was substantially weaker. In the overhead image, the sealed crown did not show the broad stray band seen in the previous open-crown study. The solid sides act as light baffles, but side and underside leakage have not been established. Rotation is a breakdown test, not a promise of constant readability. This does not establish a real LED result."},
+    {"title":"Evidence and unresolved risks","body":"Final Blender mesh audit found zero nonmanifold edges, positive signed volume and 179 × 154 × 152 mm bounds. An independent binary STL audit found 128 triangles, 192 edges with two incident faces each and one connected component. This is not a slicer or physical print result. The broad blank upper face is still visually plain, and the underside leakage is not proven by the overhead viewer. Actual Etevia touch light and rechargeable E26 insertion, controls, charge port, retention, emitter size, beam, floor illuminance, material transmission, ventilation and temperature have not been measured. A finite emitter may blur the numeral beyond recognition. No print candidate has been chosen and no external AI review was sent."}
+  ]
+}
