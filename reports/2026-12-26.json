@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-26",
+  "headline": "Projection Dial",
+  "headlineEn": "Projection Dial",
+  "summary": "対向する二つの逆投影開口を持つ幅広のシェード。回転の0°と180°で、同じ床領域の「5」と矢印を切り替える光の習作。",
+  "summaryEn": "A broad two-sided shade casts a five or an arrow at two indexed rotations.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-26_projection-dial.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/projection-dial.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/projection-dial.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/projection-dial-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/projection-dial.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_projection_dial.py"
+    },
+    {
+      "label": "Design review",
+      "url": "../designs/lanterns/2026-12-26/review.md"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Rule and dimensions",
+      "body": "Two opposite planar panels use the inverse ray rule from a floor target to a virtual point source (0,+30,125) mm. A continuous 17 mm target stroke forms the 5; a single seven-vertex polygon forms the arrow. The rear mask is the front target mirrored through a 180° rotation, so each panel faces the same near-floor reading zone at one indexed angle. Eight unequal planar sides form a broad shade with an integral 5–16 mm high flared grip belt, sealed crown and open underside. Final bounds 232.19 × 150 × 146 mm. Nominal front/back wall 6 mm and roof 9 mm; planned minimum structural width is 6 mm, subject to local CAD/slicer checks. The bottom passage and physical LED support are not fitted."
+    },
+    {
+      "title": "Difference and revision",
+      "body": "Compared with Dec 22 graded-cell skin, Dec 23 three-arc wall projector, and Dec 25 seven-sided single-face monolith, this is a wider opposed-panel silhouette with two-state topology, a shaped grip belt, sparse paired openings, lighter mineral material and an oblique camera. Initial preview looked dark and box-like. The first revision added the grip belt, brightened material and changed camera, but placed the 125 mm virtual source inside the 123–132 mm roof solid, so the floor went dark. A second render raised the crown to 146 mm with roof underside at 137 mm; the GLB projection was checked again. All three PNG iterations were visually inspected."
+    },
+    {
+      "title": "Virtual floor interaction",
+      "body": "The public viewer displays direct light and shadow cast by this GLB, not a separately drawn numeral. At 125 mm source height, 0° produces a readable 5 and 180° produces a right-pointing arrow from the specified near side; 90° breaks the image. Desktop and 390 px phone views were checked with controls closed and open. A small unwanted light patch from the opposite aperture appears behind the object in each indexed position. The roof covers upward rays in this ideal model, but the open underside and side leakage are not fully evaluated. This is not proof of readable projection from a real commercial LED."
+    },
+    {
+      "title": "Evidence and unresolved risks",
+      "body": "Blender mesh audit: 108 vertices, 78 faces, zero nonmanifold edges, positive signed volume. Independent binary STL audit: 220 triangles, 330 unique edges, each used twice, one connected component. No slicer or physical print check. The small rear stray patch, broad unlit faces, real rotational alignment and absence of a physical detent remain weaknesses. Etevia 70 × 70 × 91 mm listing and E26 rechargeable bulb are reference cores; neither has been measured for actual fit, operation, charging, retention, emitter size, beam, light output, material transmission, ventilation or temperature. No print candidate is selected. No independent external AI review was sent for this design."
+    }
+  ]
+}
