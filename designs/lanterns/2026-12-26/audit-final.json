@@ -56,6 +56,17 @@
     "five": 0,
     "arrow": 180
   },
+  "stationary_rear_baffle": {
+    "vertices": 12,
+    "faces": 14,
+    "nonmanifold_edges": 0,
+    "signed_volume_mm3": 85320.0,
+    "bounds_mm": [
+      90.0,
+      18.0,
+      130.0
+    ]
+  },
   "five_mask_bounds_xz_mm": [
     [
       -34.25,

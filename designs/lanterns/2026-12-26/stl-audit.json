@@ -1,7 +1,16 @@
 {
-  "triangles": 220,
-  "unique_vertices": 108,
-  "edges": 330,
-  "non_two_face_edges": 0,
-  "components": 1
+  "shade": {
+    "triangles": 220,
+    "unique_vertices": 108,
+    "edges": 330,
+    "non_two_face_edges": 0,
+    "components": 1
+  },
+  "stationary_baffle": {
+    "triangles": 20,
+    "unique_vertices": 12,
+    "edges": 30,
+    "non_two_face_edges": 0,
+    "components": 1
+  }
 }

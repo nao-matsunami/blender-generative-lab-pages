@@ -25,10 +25,18 @@ The unlit form still has broad plain faces, so the handling idea and floor inter
 | Concern | Design assumption | Check performed | Observation | Physical test still needed |
 | --- | --- | --- | --- | --- |
 | 0°/180° imagery | Opposed inverse masks target one near-floor zone | Desktop and 390 px browser with own GLB and ideal point light | 5 at 0°, arrow at 180°; 90° breaks both | Cardboard masks with chosen rechargeable LED, fixed reading position and photographs |
-| Stray light | Solid sides and roof should constrain most rays | Browser at both indexed positions and intermediate angle | Opposite aperture casts small extra patches behind shell | Baffle geometry and real LED beam/ambient-light test |
+| Stray light | A stationary cowl can cover the rear aperture while the shade rotates | Revised GLB in browser at 0° and 180°, 125 mm and 92 mm | Intended front image remains; the earlier rear ghost is absent in the checked views | Confirm stationary mounting, real LED beam and material transmission |
 | Mesh closure | One joined shell with grip | Blender mesh audit and independent binary STL edge/component audit | 0 nonmanifold edges, positive volume; 220 STL triangles, 330 edges each twice, one component | PrusaSlicer with actual printer/material profile; local opening and belt layers |
 | Stability and handling | Broad continuous base and grip belt | Geometry and preview inspection only | 232.19 × 150 mm footprint; 6 mm nominal wall; no physical detent | Print small grip/rotation segment, measure friction and tipping |
 | Removable LED | Open bottom offers insertion route | Dimensional drawing only | Etevia listing 70 × 70 × 91 mm; E26 envelope unknown | Measure actual core, port, controls, retention and repeated insertion |
 | Optical and thermal outcome | Virtual point creates crisp images | Ideal real-time shadow map only | Finite emitter, transmission, beam, illuminance and heat not represented | Real LED and material tests, continuous-operation temperature |
 
 No independent external AI review was sent; AI critique cannot substitute for slicer or physical measurements.
+
+## 2026-12-26 evening correction — balance of the two projections
+
+The user observed that the 5 looked stretched when the opposite arrow was shown. Two mechanisms needed separate checks: light escaping from the aperture on the far side, and a mismatch between the actual viewer source height and the 125 mm inverse-projection design height. The user's open viewer was set to **92 mm**, at which the front 5 itself enlarged substantially.
+
+The revised GLB includes a **separate stationary L-section cowl**, 90 × 18 × 130 mm, at local `y=47..65 mm`. Its upright part spans `y=59..65 mm`, behind the virtual point at `y=30 mm`. The exterior shade alone rotates. In the local point-light viewer, 0°/125 mm still casts the 5 and 180°/125 mm still casts the arrow; the ghost from the rear-facing aperture was no longer visible in either checked view. At 92 mm, no rear glyph appeared in the checked views, but the foreground 5 and arrow still enlarged. The viewer adds a 125 mm reset and an explicit off-design-height note. This preserves the failure mode for inspection rather than hiding it.
+
+The shade and cowl are separate STL parts. The shade remains 220 triangles, one component and all 330 edges two-face. The cowl is 20 triangles, one component and all 30 edges two-face; Blender found positive volume and zero nonmanifold edges. The cowl's foot, attachment to a stationary LED carrier, clearance during shell rotation, possible collision with Etevia/E26 hardware, ventilation, slicing and heat are **unverified**. Do not treat the virtual balance as a validated physical lamp. If the measured emitter center is around 92 mm rather than 125 mm, both apertures should be inverse-projected again for the chosen fixed source height; an image sharp at both heights is not claimed.

@@ -18,6 +18,10 @@
       "url": "../exports/stl/projection-dial.stl"
     },
     {
+      "label": "Stationary baffle STL",
+      "url": "../exports/stl/projection-dial-baffle.stl"
+    },
+    {
       "label": "Preview PNG",
       "url": "../renders/projection-dial-preview.png"
     },
@@ -37,7 +41,7 @@
   "sections": [
     {
       "title": "Rule and dimensions",
-      "body": "Two opposite planar panels use the inverse ray rule from a floor target to a virtual point source (0,+30,125) mm. A continuous 17 mm target stroke forms the 5; a single seven-vertex polygon forms the arrow. The rear mask is the front target mirrored through a 180° rotation, so each panel faces the same near-floor reading zone at one indexed angle. Eight unequal planar sides form a broad shade with an integral 5–16 mm high flared grip belt, sealed crown and open underside. Final bounds 232.19 × 150 × 146 mm. Nominal front/back wall 6 mm and roof 9 mm; planned minimum structural width is 6 mm, subject to local CAD/slicer checks. The bottom passage and physical LED support are not fitted."
+      "body": "Two opposite planar panels use the inverse ray rule from a floor target to a virtual point source (0,+30,125) mm. A continuous 17 mm target stroke forms the 5; a single seven-vertex polygon forms the arrow. The rear mask is the front target mirrored through a 180° rotation, so each panel faces the same near-floor reading zone at one indexed angle. Eight unequal planar sides form a broad shade with an integral 5–16 mm high flared grip belt, sealed crown and open underside. Final bounds 232.19 × 150 × 146 mm. Nominal front/back wall 6 mm and roof 9 mm; planned minimum structural width is 6 mm, subject to local CAD/slicer checks. The bottom passage and physical LED support are not fitted. A later revision adds a separate stationary L-section rear baffle, 90 × 18 × 130 mm, which stays with the ideal light source as the shell rotates. The cowl and shade are distinct meshes in the GLB and distinct STL parts; an actual fixed carrier, fit and clearance have not been designed."
     },
     {
       "title": "Difference and revision",
@@ -45,11 +49,11 @@
     },
     {
       "title": "Virtual floor interaction",
-      "body": "The public viewer displays direct light and shadow cast by this GLB, not a separately drawn numeral. At 125 mm source height, 0° produces a readable 5 and 180° produces a right-pointing arrow from the specified near side; 90° breaks the image. Desktop and 390 px phone views were checked with controls closed and open. A small unwanted light patch from the opposite aperture appears behind the object in each indexed position. The roof covers upward rays in this ideal model, but the open underside and side leakage are not fully evaluated. This is not proof of readable projection from a real commercial LED."
+      "body": "The public viewer displays direct floor light and shadow cast by the artwork GLB, not a drawn image. At the designed 125 mm source height, 0° produces a readable 5 and 180° a right-pointing arrow; 90° breaks both. The user's follow-up identified an elongated 5 when the opposite arrow was selected. The original shade lit both opposed apertures at once, producing rear-side ghost light. A separate baffle is now kept stationary behind the virtual point source while only the shell rotates. Local desktop checks at 0° and 180° found the rear ghost suppressed and the intended front image retained. At 92 mm the 5 itself becomes much larger and stretches beyond the intended floor zone, and the arrow also grows: that is a source-height mismatch separate from ghost light. The viewer now provides a reset to 125 mm and flags off-design heights. These ideal point-source checks do not establish a real LED outcome."
     },
     {
       "title": "Evidence and unresolved risks",
-      "body": "Blender mesh audit: 108 vertices, 78 faces, zero nonmanifold edges, positive signed volume. Independent binary STL audit: 220 triangles, 330 unique edges, each used twice, one connected component. No slicer or physical print check. The small rear stray patch, broad unlit faces, real rotational alignment and absence of a physical detent remain weaknesses. Etevia 70 × 70 × 91 mm listing and E26 rechargeable bulb are reference cores; neither has been measured for actual fit, operation, charging, retention, emitter size, beam, light output, material transmission, ventilation or temperature. No print candidate is selected. No independent external AI review was sent for this design."
+      "body": "The shade's Blender mesh audit remains zero nonmanifold edges with positive volume. The new stationary baffle is separately closed, with 12 vertices, 14 faces, zero nonmanifold edges, positive volume and bounds 90 × 18 × 130 mm. Independent binary STL audits: shade 220 triangles / 330 two-face edges / one component; baffle 20 triangles / 30 two-face edges / one component. Two-part assembly, attachment, rotation clearance, local 6 mm wall/overhang paths, slicer and print results are untested. The 92 mm source-height distortion, broad unlit faces and lack of a physical detent remain weaknesses. Etevia 70 × 70 × 91 mm listing and E26 rechargeable bulb are reference cores; neither has been measured for fit against the baffle, operation, charging, retention, emitter size, beam, output, transmission, ventilation or temperature. No print candidate or independent external AI review is claimed."
     }
   ]
 }
