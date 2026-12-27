@@ -1,0 +1,9 @@
+{
+  "triangles": 200,
+  "unique_vertices": 100,
+  "unique_edges": 300,
+  "edge_incidence_counts": {
+    "2": 300
+  },
+  "components": 1
+}

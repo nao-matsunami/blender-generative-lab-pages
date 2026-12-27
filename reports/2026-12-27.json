@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "headline": "Pleated Wing Beacon",
+  "headlineEn": "Pleated Wing Beacon",
+  "summary": "16点の折り線が側面へ翼状の襞を作る、縦長の床投影シェード。仮想点光源と一続きの逆投影開口で、指定位置から読める「5」を検討する。",
+  "summaryEn": "A tapered sixteen-point folded shell casts a floor five from one inverse-projected opening.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2026-12-27_pleated-wing-beacon.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/pleated-wing-beacon.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/pleated-wing-beacon.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/pleated-wing-beacon-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/pleated-wing-beacon.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_pleated_wing_beacon.py"
+    },
+    {
+      "label": "Design review",
+      "url": "../designs/lanterns/2026-12-27/review.md"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Generating rule and form",
+      "body": "An asymmetric sixteen-point perimeter alternates deep and shallow side folds while keeping the optical front on y=-75 mm. Top x positions contract to 70–76% of the base; non-front y positions contract to 78%. A 6 mm coordinate offset defines the inner wall and a 9 mm sealed roof joins it. The final STL is 214 × 146 × 170 mm. It stands on a continuous bottom lip and is open below for a removable commercial light core, but no holder or joint has been fitted. The target floor path is a broad continuous 5 around y=-105 to -185 mm, inverse-projected from the ideal source (0,+30,125) mm; its final target stroke is 18 mm. Local structural minimum width has not been measured by a slicer."
+    },
+    {
+      "title": "Difference and visual revision",
+      "body": "Against Dec 23 Arc Projection Shade, Dec 25 Floor Five Monolith and Dec 26 Projection Dial, this study changes the tall tapered wing silhouette, sixteen-point folded perimeter and side rhythm, chalked celadon material, and higher oblique camera. It replaces the two-state rotation and grip belt with one stable front opening. The first GUI render at 182 mm height was dark and hid the folds; the second lowered the roof to 170 mm, lightened the material, raised exposure and moved the camera. Both PNG previews were visually inspected. The front plane remains broad and visually quiet; some rear folds still read dark."
+    },
+    {
+      "title": "Direct virtual light test",
+      "body": "The public interactive page loads this work’s GLB and uses a virtual point source to illuminate and shadow the floor. It does not paint a separate numeral. At 125 mm height and 0° rotation, the near-side floor shows a readable 5. At 95 mm, the glyph enlarges and extends toward the viewing boundary, reducing its intended placement. Rotation also breaks the designed orientation. The sealed top blocks direct upward escape in this geometry; the open bottom and other stray paths have not been photometrically measured. These are ideal point-source display observations, not a test of Etevia or E26 output."
+    },
+    {
+      "title": "Evidence and remaining risks",
+      "body": "Blender mesh audit: zero nonmanifold edges, positive signed volume; independent binary STL audit: 200 triangles, 300 unique edges all incident to two faces, one connected component. These establish closed mesh topology, not printing feasibility. Deep corrugation corners, local wall thickness, support and overhang paths, build envelope, stable contact, LED removal path, retention, charging access, operation, ventilation and operating heat need slicer and physical tests. Etevia listing is 70 × 70 × 91 mm; E26 dimensions and both actual emitter size, beam, illuminance and transmission remain unmeasured. No print candidate was chosen and no external AI review was sent."
+    }
+  ]
+}
