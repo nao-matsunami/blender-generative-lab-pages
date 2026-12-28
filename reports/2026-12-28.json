@@ -1,0 +1,22 @@
+{
+  "date":"2026-12-28",
+  "headline":"Sheared Ridge Shade",
+  "headlineEn":"Sheared Ridge Shade",
+  "summary":"高さごとにずれる稜線を持つ楔形シェード。仮想点光源で床に読める「5」を試す。",
+  "summaryEn":"A four-level sheared loft with a canted crest casts a floor five from one inverse-projected opening.",
+  "links":[
+    {"label":"Interactive Blender GLB","url":"../outputs/2026-12-28_sheared-ridge-shade.html"},
+    {"label":"GLB","url":"../exports/glb/sheared-ridge-shade.glb"},
+    {"label":"STL","url":"../exports/stl/sheared-ridge-shade.stl"},
+    {"label":"Preview PNG","url":"../renders/sheared-ridge-shade-preview.png"},
+    {"label":"Transparent PNG","url":"../renders/sheared-ridge-shade.png"},
+    {"label":"Generator","url":"../offline/generate_sheared_ridge_shade.py"},
+    {"label":"Design review","url":"../designs/lanterns/2026-12-28/review.md"}
+  ],
+  "sections":[
+    {"title":"Generating rule and form","body":"A nine-point footprint is lofted through four levels. The optical front stays at y=-75 mm; the sides contract 22%, shear right by up to 16 mm, and gain up to 21 mm of middle-level displacement. The rear contracts 27%. An off-centre raised roof point creates a sealed crest. Bounds are 220.08 × 142 × 174 mm. Nominal coordinate wall inset is 6 mm and roof edge thickness 9 mm. A continuous base rim leaves the underside open for a removable commercial light, but no holder is designed."},
+    {"title":"Difference and visual revision","body":"Relative to Dec 25 Monolith, Dec 26 Dial and Dec 27 Wing, the low wedge silhouette, four-level sheared loft, broad diagonal side rhythm, raised crest, warm porcelain material and oblique camera differ. The first Blender GUI preview was dark with a flat roof. The revised render enlarged the side displacement, added the crest, brightened the material and changed the camera; both previews were visually inspected. The broad front remains visually plain."},
+    {"title":"Direct virtual light study","body":"The public page loads this work's GLB and directly displays its virtual point-source floor illumination and shadow, without a drawn numeral image. The continuous 18 mm target stroke is inverse-projected from source (0,+30,125) mm. Compare 125 mm and 95 mm source heights and rotation. The roof is closed; underside and side leakage need physical study. Actual Etevia/E26 emitter area, beam, transmission, illuminance and temperature remain unmeasured, so a virtual 5 is not a real LED result."},
+    {"title":"Evidence and remaining risks","body":"Blender audit: zero nonmanifold edges and positive signed volume. Independent binary STL audit: 226 triangles, 339 two-face edges, one connected component. These do not establish printing feasibility. Local widths, slicer supports, build envelope, stability, LED fit and access, controls, charging, retention, ventilation and running heat are untested. Etevia listing dimensions are 70 × 70 × 91 mm; E26 dimensions are not confirmed. No print candidate or external AI review was selected."}
+  ]
+}
