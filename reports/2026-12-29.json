@@ -1,0 +1,22 @@
+{
+  "date":"2026-12-29",
+  "headline":"Twin Crest Projection",
+  "headlineEn":"Twin Crest Projection",
+  "summary":"二峰の角張ったシェードに二つの逆投影開口を設け、仮想点光源で床に並ぶ「5」を検討。",
+  "summaryEn":"An extruded double-crest section carries two separate apertures designed backward from staggered floor fives.",
+  "links":[
+    {"label":"Interactive Blender GLB","url":"../outputs/2026-12-29_twin-crest-projection.html"},
+    {"label":"GLB","url":"../exports/glb/twin-crest-projection.glb"},
+    {"label":"STL","url":"../exports/stl/twin-crest-projection.stl"},
+    {"label":"Preview PNG","url":"../renders/twin-crest-projection-preview.png"},
+    {"label":"Transparent PNG","url":"../renders/twin-crest-projection.png"},
+    {"label":"Generator","url":"../offline/generate_twin_crest_projection.py"},
+    {"label":"Design review","url":"../designs/lanterns/2026-12-29/review.md"}
+  ],
+  "sections":[
+    {"title":"Generating rule and dimensions","body":"An asymmetric seven-vertex x-z profile with two crests and a central saddle is extruded 145 mm in depth, then hollowed from below. Bounds: 224 × 145 × 195 mm. Nominal front/rear walls are 7 mm, side walls 6 mm, roof clearance 10 mm or more; local minimum thickness is not measured. The continuous base rim encloses a nominal 212 × 131 mm open access rectangle. A removable commercial light is assumed but no holder is fixed."},
+    {"title":"Two inverse-projected targets","body":"Two separate continuous 12 mm floor strokes are centered about x=-45 and +45 mm; the right target is 9 mm farther from the shade. Both are projected backward from source (0,+30,125) mm to the planar front y=-75 mm. Their front mask x extents are -57.5..-9.58 and 10.29..50.72 mm, leaving a nominal 19.87 mm horizontal bridge between bounding boxes. Cutters follow the source rays through the wall: the first straight-cut GLB clipped both digits. In the revised local GLB viewer, two separated fives read at 125 mm; at 95 mm they enlarge and leave the viewing region. The public view uses the GLB and virtual point light directly, with no overlaid numeral."},
+    {"title":"Variation and visual revision","body":"Compared with Dec 26 Dial, Dec 27 Wing and Dec 28 Ridge, this work changes to a wide double-crest silhouette, an extruded profile rather than a rotating belt, pleat field or multi-level loft, and a paired staggered optical rhythm. Mineral slate and a closer oblique camera further change the presentation. The first GUI preview was dark and the saddle shallow; the revised render deepened the saddle, enlarged the strokes, brightened the material and changed the camera. The front remains broad and visually plain when unlit."},
+    {"title":"Evidence and limitations","body":"Blender reports zero nonmanifold edges and positive signed volume. Independent binary STL edge audit found 220 triangles and 330 two-face edges. These are geometry checks, not slicer or physical results. The actual Etevia 70 × 70 × 91 mm listed body and E26 unit still require measured insertion, operation, charging and retention checks. Ventilation, temperature, finite emitter blur, beam, real floor illuminance, local widths, support, stability and print quality remain untested. No print candidate or independent external AI review was selected."}
+  ]
+}
