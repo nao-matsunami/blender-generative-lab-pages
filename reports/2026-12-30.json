@@ -1,0 +1,22 @@
+{
+  "date":"2026-12-30",
+  "headline":"Keel Aperture",
+  "headlineEn":"Keel Aperture",
+  "summary":"三段の側面を張り出し・後退させた非具象シェードで、床に読める一つの「5」を仮想光源で検討。",
+  "summaryEn":"A swept three-level shell with one inverse-projected floor numeral aperture.",
+  "links":[
+    {"label":"Interactive Blender GLB","url":"../outputs/2026-12-30_keel-aperture.html"},
+    {"label":"GLB","url":"../exports/glb/keel-aperture.glb"},
+    {"label":"STL","url":"../exports/stl/keel-aperture.stl"},
+    {"label":"Preview PNG","url":"../renders/keel-aperture-preview.png"},
+    {"label":"Transparent PNG","url":"../renders/keel-aperture.png"},
+    {"label":"Generator","url":"../offline/generate_keel_aperture.py"},
+    {"label":"Design review","url":"../designs/lanterns/2026-12-30/review.md"}
+  ],
+  "sections":[
+    {"title":"Generating rule and dimensions","body":"A twelve-vertex ground plan is swept through three levels: a 1.08× lateral bow at 48% height and a 0.79× upper contraction; the rear is displaced 8–15 mm while the planar front stays at y=-75 mm. The final rear crown rises by about 18 mm. Bounds 238.68 × 162.95 × 173.26 mm. Nominal coordinate wall offset 7 mm and roof gap 10 mm; local minimum width remains unmeasured. A continuous planar bottom rim surrounds an open underside for removable LED access, but no holder is specified."},
+    {"title":"Floor projection","body":"A continuous 17 mm target stroke is drawn on the floor near y=-105..-185 mm, then inverse-projected from ideal source (0,+30,125) mm into a ray-aligned front-wall aperture. The public viewer renders the GLB casting its own light, without a glyph overlay. In local browser review at 125 mm and 0°, the 5 reads; at 95 mm it enlarges, moves, and its lower end is cropped. Rotation is an off-axis comparison, not a claim of continual readability. A closed roof blocks direct upward escape in this mesh; bottom and real-world leakage remain unmeasured."},
+    {"title":"Variation and render revision","body":"Relative to Dec 27 Pleated Wing Beacon, Dec 28 Sheared Ridge Shade, and Dec 29 Twin Crest Projection, this study changes to a bowed keel silhouette, one aperture rather than the latest paired cuts, a three-level swept perimeter rather than a constant-depth extrusion, a broad side-belt rhythm rather than twin angular roof peaks, warmer limestone material, and an oblique front composition. The first render was dark and flat; the second changed roof slope, camera, material exposure and area lighting. Both PNGs were visually inspected. The upper front remains broad and plain."},
+    {"title":"Evidence and limits","body":"Blender reports zero nonmanifold edges and positive signed volume. Independent binary STL audit found 216 triangles, 324 edges each incident to two faces, and one component. No slicer or print test was performed, and this is not print-ready. Etevia's listed 70 × 70 × 91 mm size and the rechargeable E26 unit do not establish physical fit: emitter size, beam, operation, charging, retention, removal, ventilation and temperature must be measured. The point-light image does not predict actual LED illuminance or edge sharpness. No print candidate or external AI review was selected."}
+  ]
+}

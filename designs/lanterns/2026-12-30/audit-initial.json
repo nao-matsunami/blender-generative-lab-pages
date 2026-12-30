@@ -1,0 +1,66 @@
+{
+  "vertices": 108,
+  "faces": 100,
+  "nonmanifold_edges": 0,
+  "signed_volume_mm3": 1037646.4652399281,
+  "bounds_mm": [
+    238.68,
+    162.95,
+    170.0
+  ],
+  "source_mm": [
+    0,
+    30,
+    125
+  ],
+  "target_path_xy_mm": [
+    [
+      34,
+      -105
+    ],
+    [
+      -33,
+      -105
+    ],
+    [
+      -34,
+      -140
+    ],
+    [
+      17,
+      -140
+    ],
+    [
+      32,
+      -151
+    ],
+    [
+      34,
+      -166
+    ],
+    [
+      27,
+      -179
+    ],
+    [
+      11,
+      -185
+    ],
+    [
+      -32,
+      -185
+    ]
+  ],
+  "target_stroke_mm": 14,
+  "mask_bounds_xz_mm": [
+    [
+      -32.65,
+      27.89
+    ],
+    [
+      22.46,
+      65.88
+    ]
+  ],
+  "rule": "three-level bowed perimeter, planar front, open bottom, 7 mm nominal wall, 10 mm crown"
+}
