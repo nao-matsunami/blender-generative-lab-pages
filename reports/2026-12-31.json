@@ -1,0 +1,22 @@
+{
+  "date":"2026-12-31",
+  "headline":"Facet Fan Shade",
+  "headlineEn":"Facet Fan Shade",
+  "summary":"一段の角面テーパーと三つの逆投影開口で、床へ広がる扇状の光を仮想点光源で検討。",
+  "summaryEn":"A ruled faceted shell and three ray-mapped apertures cast separated floor beams in a virtual point-light study.",
+  "links":[
+    {"label":"Interactive Blender GLB","url":"../outputs/2026-12-31_facet-fan-shade.html"},
+    {"label":"GLB","url":"../exports/glb/facet-fan-shade.glb"},
+    {"label":"STL","url":"../exports/stl/facet-fan-shade.stl"},
+    {"label":"Preview PNG","url":"../renders/facet-fan-shade-preview.png"},
+    {"label":"Transparent PNG","url":"../renders/facet-fan-shade.png"},
+    {"label":"Generator","url":"../offline/generate_facet_fan_shade.py"},
+    {"label":"Design review","url":"../designs/lanterns/2026-12-31/review.md"}
+  ],
+  "sections":[
+    {"title":"Generating rule and dimensions","body":"A ten-corner ground ring rises to a crown contracted 0.75× in x and 0.84× in y, with the side and rear shifted by 10–11 mm. The front remains on the y=-75 mm optical plane. Bounds 213 × 160 × 158 mm. Nominal coordinate wall inset is 7 mm and closed-roof separation is 10 mm. The open underside has a continuous ground rim for LED removal; no holder or charging arrangement is fixed. The local minimum material width is unmeasured. The three mask x bounding gaps are 8.65 and 16.44 mm nominal, not a local-width proof."},
+    {"title":"Light and shadow","body":"Three distinct floor kite targets near y=-107..-184 mm are reverse-projected from ideal point source (0,+30,125) mm and cut through the front wall along the corresponding rays. The public GLB directly casts the three light regions on the floor, without a drawn overlay. Local viewer inspection at 125 mm/0° showed three separated kites. At 95 mm they enlarged, moved and partly left the horizontal frame. The roof is closed; underside and side leakage are not physically measured. Rotation changes alignment."},
+    {"title":"Variation and revision","body":"Compared with Dec 28 Sheared Ridge Shade, Dec 29 Twin Crest Projection and Dec 30 Keel Aperture, this study changes silhouette to a compact faceted taper, topology to three disjoint kites rather than numeral apertures, construction to a single ruled rise rather than layered sweep or crest extrusion, surface rhythm to three oblique beams, and material/camera to pale graphite and a higher front angle. The first Blender preview was dark and tall. The revision shortened the shell from 174 to 158 mm, widened targets from 18 to 21 mm, increased material exposure and moved the camera. A final pass increased outer target spacing to protect the left bridge. Initial and final previews were visually inspected. The upper front remains visually plain."},
+    {"title":"Evidence and limits","body":"Blender audit reports zero nonmanifold edges and positive signed volume. Independent binary STL audit found 154 triangles, 231 two-face edges and one component. No slicer, print or real LED test has been done, so this is a design study, not print-ready. The Etevia touch light lists 70 × 70 × 91 mm; rechargeable E26 outer dimensions remain unverified. Fit, operation, charging, retention, emitter size, beam, transmission, illuminance, ventilation and continuous-use temperature require measurement. No print candidate or external AI critique was selected."}
+  ]
+}
