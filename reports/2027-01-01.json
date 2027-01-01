@@ -1,0 +1,22 @@
+{
+  "date":"2027-01-01",
+  "headline":"Torsion Crescent Shade",
+  "headlineEn":"Torsion Crescent Shade",
+  "summary":"四段のねじれた楕円シェードから、仮想点光源による床の三日月状の光を検討。",
+  "summaryEn":"A four-level twisted elliptical shell casts a floor crescent in an ideal point-light study.",
+  "links":[
+    {"label":"Interactive Blender GLB","url":"../outputs/2027-01-01_torsion-crescent-shade.html"},
+    {"label":"GLB","url":"../exports/glb/torsion-crescent-shade.glb"},
+    {"label":"STL","url":"../exports/stl/torsion-crescent-shade.stl"},
+    {"label":"Preview PNG","url":"../renders/torsion-crescent-shade-preview.png"},
+    {"label":"Transparent PNG","url":"../renders/torsion-crescent-shade.png"},
+    {"label":"Generator","url":"../offline/generate_torsion_crescent_shade.py"},
+    {"label":"Design review","url":"../designs/lanterns/2027-01-01/review.md"}
+  ],
+  "sections":[
+    {"title":"Generating rule and dimensions","body":"A 24-sector elliptical shell rises through four rings at 0, 54, 108 and 158 mm. Final twist angles are 0/12/27/47° and contraction factors 1/.96/.86/.72. Bounds are 201.15 × 156 × 158 mm. Nominal radial wall inset is 7 mm, crown separation 10 mm. The continuous open bottom provides a standing rim and a route for LED removal; holder and charging arrangement remain undecided. Local minimum material widths and bottom clearance at the aperture have not been measured."},
+    {"title":"Light and shadow","body":"A continuous floor crescent centered at (0,-165) mm, outer radius 50 mm and ribbon width 21 mm is reverse-projected from ideal source (0,+30,125) mm into the shell. The public GLB casts the image directly, without a drawn overlay. Local viewer inspection showed a clear C-shaped region at 125 mm; at 95 mm it expanded and partly left the frame. Rotation changes alignment. The roof is closed, while open-bottom and side spill need broader inspection. Actual Etevia/E26 beam, emitter area, illuminance and temperature are unknown."},
+    {"title":"Variation and revision","body":"Compared with Dec 29 Twin Crest, Dec 30 Keel and Dec 31 Facet Fan, this study changes silhouette to a tapered elliptical drum, topology to a single continuous ribbon aperture, construction to a four-ring torsion loft, surface rhythm to rotating diagonal facets and material to chalk ceramic. The first Blender preview was dark, tall and had a small opening. The revision shortened the body, strengthened the twist, widened the target and changed material and camera. Both PNGs were visually inspected. The broad crown and right side remain plain."},
+    {"title":"Evidence and limits","body":"Blender mesh audit reports zero nonmanifold edges and positive signed volume. Independent binary STL audit found 654 triangles, 981 two-face edges and one component. No slicer, print, real LED fit, touch/remote operation, charging, retention, ventilation or temperature test has been done. The Etevia reference lists 70 × 70 × 91 mm; rechargeable E26 outer dimensions are unknown. No print candidate or independent AI design review was selected. This is a design study, not print-ready or a finished electrical product."}
+  ]
+}

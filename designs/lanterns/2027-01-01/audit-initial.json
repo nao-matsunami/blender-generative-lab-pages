@@ -1,0 +1,29 @@
+{
+  "vertices": 322,
+  "faces": 268,
+  "nonmanifold_edges": 0,
+  "signed_volume_mm3": 716507.8299731996,
+  "bounds_mm": [
+    201.15,
+    156.0,
+    170.0
+  ],
+  "source_mm": [
+    0,
+    30,
+    125
+  ],
+  "floor_crescent": {
+    "center_xy_mm": [
+      0,
+      -153
+    ],
+    "outer_radius_mm": 42,
+    "ribbon_width_mm": 13,
+    "angles_deg": [
+      35,
+      325
+    ]
+  },
+  "rule": "24-sector ellipse; four rising rings twisted 0/6/17/31 deg and contracted 1/.96/.86/.75; 7 mm nominal radial wall, 10 mm crown, open continuous ground rim"
+}
