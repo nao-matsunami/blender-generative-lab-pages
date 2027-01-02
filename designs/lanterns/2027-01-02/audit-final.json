@@ -1,0 +1,71 @@
+{
+  "vertices": 196,
+  "faces": 189,
+  "nonmanifold_edges": 0,
+  "signed_volume_mm3": 648248.5742454268,
+  "bounds_mm": [
+    224.41,
+    184.64,
+    145.0
+  ],
+  "source_mm": [
+    0,
+    30,
+    125
+  ],
+  "floor_targets_xy_mm": [
+    [
+      [
+        -63,
+        -109
+      ],
+      [
+        -35,
+        -109
+      ],
+      [
+        -31,
+        -153
+      ],
+      [
+        -47,
+        -204
+      ],
+      [
+        -68,
+        -204
+      ],
+      [
+        -51,
+        -153
+      ]
+    ],
+    [
+      [
+        16,
+        -115
+      ],
+      [
+        38,
+        -115
+      ],
+      [
+        59,
+        -169
+      ],
+      [
+        39,
+        -217
+      ],
+      [
+        18,
+        -217
+      ],
+      [
+        39,
+        -166
+      ]
+    ]
+  ],
+  "rule": "20-sector fivefold radial fold plus threefold bias; four height rings, two ray-cut bent apertures; 7 mm nominal radial inset, 10 mm crown depth, continuous open ground rim"
+}

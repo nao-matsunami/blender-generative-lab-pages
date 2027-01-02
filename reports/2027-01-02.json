@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-02",
+  "headline": "Counterfold Beacon",
+  "headlineEn": "Counterfold Beacon",
+  "summary": "非対称の多角形シェードと二つの折れた開口で、床への光条を仮想点光源で検討。",
+  "summaryEn": "A folded polygonal shell opens two bent floor beams in an ideal point-light study.",
+  "links": [
+    {
+      "label": "Interactive Blender GLB",
+      "url": "../outputs/2027-01-02_counterfold-beacon.html"
+    },
+    {
+      "label": "GLB",
+      "url": "../exports/glb/counterfold-beacon.glb"
+    },
+    {
+      "label": "STL",
+      "url": "../exports/stl/counterfold-beacon.stl"
+    },
+    {
+      "label": "Preview PNG",
+      "url": "../renders/counterfold-beacon-preview.png"
+    },
+    {
+      "label": "Transparent PNG",
+      "url": "../renders/counterfold-beacon.png"
+    },
+    {
+      "label": "Generator",
+      "url": "../offline/generate_counterfold_beacon.py"
+    },
+    {
+      "label": "Design review",
+      "url": "../designs/lanterns/2027-01-02/review.md"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Generating rule and dimensions",
+      "body": "A 20-sector shell rises through four rings at 0, 34, 88 and 145 mm. Fivefold radial folding and a threefold bias shift the facets without applied ribs. Bounds are 224.41 × 184.64 × 145 mm. Nominal radial wall inset is 7 mm and crown separation is 10 mm. The continuous open ground rim permits bottom access; LED holder, charging arrangement, local minimum widths and insertion clearance have not been determined."
+    },
+    {
+      "title": "Light and shadow",
+      "body": "Two offset bent floor targets spanning y=-109..-217 mm are ray-cut into the front region from an ideal source at (0,+30,125) mm. The GLB directly casts the floor light without a drawn image. Local browser inspection showed two distinct bent floor regions at 125 mm. At 95 mm they enlarged, and the left region ran beyond the frame. The sculptural view showed both front cuts, with no clipping of the shell. The viewer exposes height, brightness, colour and rotation. Actual Etevia/E26 emitter area, beam, illuminance, transmission and temperature are unknown."
+    },
+    {
+      "title": "Variation and revision",
+      "body": "Compared with Dec 30 Keel, Dec 31 Facet Fan and Jan 1 Torsion Crescent, this study changes silhouette to a low radial folded vessel, topology to two separated angular strokes, construction to a biased fivefold ring loft, surface rhythm to vertical facets and material to pale basalt. The initial render was dark with tiny cuts. The revision enlarged the cuts, shortened the shell, brightened the finish and moved the camera. All previews were visually inspected. The closed crown and broad right face remain plain."
+    },
+    {
+      "title": "Evidence and limits",
+      "body": "Blender mesh audit found zero nonmanifold edges and positive signed volume. Independent binary STL audit found 396 triangles, 594 two-face edges and one component. Slicer, print, real LED fit, operation, charging, retention, ventilation, stability and heat remain untested. The Etevia reference lists 70 × 70 × 91 mm; rechargeable E26 outer dimensions are unknown. No print candidate or independent AI review was selected. This remains a design study, not print-ready or a finished electrical product."
+    }
+  ]
+}
